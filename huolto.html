@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RnL Control Panel: vikailmoitus ja tuki | Rock'n Logic</title>
-<meta name="description" content="RnL Control Panel -paneelin vikailmoitus, käyttöapu ja yhteydenotto. Paneelin näytön QR-koodi tuo tänne laitteen tunnisteen kanssa.">
+<title>R’nL Panel: vikailmoitus ja tuki | Rock'n Logic</title>
+<meta name="description" content="R’nL Panel -paneelin vikailmoitus, käyttöapu ja yhteydenotto. Paneelin näytön QR-koodi tuo tänne laitteen tunnisteen kanssa.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://rocknlogic.fi/huolto">
 <meta name="theme-color" content="#0a0c0f">
@@ -33,7 +33,7 @@
     </a>
     <nav aria-label="Päävalikko">
       <a href="/#palvelut">Palvelut</a>
-      <a href="/#paneelipc" class="nav-cp">Control Panel</a>
+      <a href="/#paneelipc" class="nav-cp">R’nL Panel</a>
       <a href="/#meista" class="nav-meista">Meistä</a>
       <a href="/#yhteystiedot">Yhteystiedot</a>
     </nav>
@@ -44,7 +44,7 @@
   <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
   <div class="wrap">
     <div class="hero-content">
-      <p class="eyebrow">RnL Control Panel</p>
+      <p class="eyebrow">R’nL Panel</p>
       <h1>Vikailmoitus ja tuki</h1>
       <p class="lede">Kerro, miten voimme auttaa. Vastaamme sähköpostitse. Paneelin ID näkyy paneelin näytön alareunassa, ja se täyttyy automaattisesti, kun luet näytön QR-koodin puhelimella.</p>
     </div>
@@ -55,11 +55,11 @@
     <div class="prose">
       <form id="huolto-form" class="contact-form" action="https://formspree.io/f/xjykgkld" method="POST">
         <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
-        <input type="hidden" name="_subject" id="f-subject" value="RnL Control Panel: yhteydenotto">
+        <input type="hidden" name="_subject" id="f-subject" value="R’nL Panel: yhteydenotto">
         <div class="valinnat" role="radiogroup" aria-label="Mihin asia liittyy">
           <label class="valinta"><input type="radio" name="topic" value="Vikailmoitus" checked><strong>Vikailmoitus</strong><span>Paneeli tai järjestelmä ei toimi oikein.</span></label>
           <label class="valinta"><input type="radio" name="topic" value="Käyttöapu"><strong>Käyttöapu</strong><span>Kysymys paneelin käytöstä tai asetuksista.</span></label>
-          <label class="valinta"><input type="radio" name="topic" value="Kiinnostus RnL Control Paneliin"><strong>Kiinnostaa paneeli</strong><span>Haluan tarjouksen tai lisätietoa omaan kohteeseen.</span></label>
+          <label class="valinta"><input type="radio" name="topic" value="Kiinnostus R’nL Paneliin"><strong>Kiinnostaa paneeli</strong><span>Haluan tarjouksen tai lisätietoa omaan kohteeseen.</span></label>
         </div>
         <div class="form-row">
           <div class="form-field"><label for="f-name">Nimi</label><input type="text" id="f-name" name="name" required></div>
@@ -103,7 +103,7 @@
     document.getElementById('laite-label').textContent = vika ? 'Paneelin ID' : 'Paneelin ID (vapaaehtoinen)';
     document.getElementById('f-message').placeholder = kiinnostus ? 'Kerro kohteesta ja tarpeesta: montako paneelia, mihin järjestelmiin?'
       : (t==='Käyttöapu' ? 'Mitä haluat tehdä paneelilla?' : 'Mitä tapahtui ja milloin? Mitä näytöllä näkyy?');
-    document.getElementById('f-subject').value='RnL Control Panel: '+t+(!kiinnostus&&id?' ('+id+')':'');
+    document.getElementById('f-subject').value='R’nL Panel: '+t+(!kiinnostus&&id?' ('+id+')':'');
   }
   var laite=document.getElementById('f-laite');
   if(id){ laite.value=id; laite.readOnly=true; }
