@@ -1,0 +1,91 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:29e8473a-a3e2-4123-b373-fc8e053afd50",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T08:46:04Z",
+    "supplier": {
+      "name": "Rock'n Logic Oy",
+      "url": [
+        "https://rocknlogic.fi"
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/rocknlogic/rnl-panel@0.51.0",
+      "name": "R'nL Panel",
+      "version": "0.51.0",
+      "purl": "pkg:generic/rocknlogic/rnl-panel@0.51.0",
+      "supplier": {
+        "name": "Rock'n Logic Oy"
+      },
+      "description": "Kosketuspaneelin sovellus (Android, fi.rocknlogic.panel). Ei ohjelmakirjastoja: käännetty Android SDK:n alustarajapintoja vasten (android.jar ei sisälly sovellukseen)."
+    },
+    "properties": [
+      {
+        "name": "rnl:kayttojarjestelma",
+        "value": "Laitteen Android ja ajurit: laitevalmistajan ohjelmistoluettelo"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "aloitussivu",
+      "name": "a.html (R'nL Panel -aloitussivu)",
+      "version": "0.51.0",
+      "supplier": {
+        "name": "Rock'n Logic Oy"
+      },
+      "licenses": [
+        {
+          "license": {
+            "name": "Rock'n Logic Oy, kaikki oikeudet pidätetään"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d0802a1cdb694b669ae4b6429be4224b84e833e1ebc77daf9038e9ff49968ef3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "chakra-petch-semibold",
+      "name": "Chakra Petch SemiBold",
+      "version": "1.000",
+      "author": "Cadson Demak / The Chakra Petch Project Authors",
+      "licenses": [
+        {
+          "license": {
+            "id": "OFL-1.1"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "45264de3204ddbd5fb3e14a2402acd5c630d16650ae5fc221d2c52da46a6734b"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/m4rc1e/Chakra-Petch"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:generic/rocknlogic/rnl-panel@0.51.0",
+      "dependsOn": [
+        "aloitussivu",
+        "chakra-petch-semibold"
+      ]
+    }
+  ]
+}
