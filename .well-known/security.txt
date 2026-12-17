@@ -1,0 +1,5 @@
+Contact: mailto:info@rocknlogic.fi
+Expires: 2027-12-17T00:00:00.000Z
+Preferred-Languages: fi, en
+Canonical: https://rocknlogic.fi/.well-known/security.txt
+Policy: https://rocknlogic.fi/panel/dokumentit/#tietoturva
