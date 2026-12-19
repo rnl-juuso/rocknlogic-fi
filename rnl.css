@@ -387,3 +387,16 @@
   @media (max-width:520px){
     .product .btn-outline{display:block;text-align:center;margin:0 0 10px;}
   }
+  /* Suunnittelijalle ja UKK (2026-12-19) */
+  .tyoselitys{color:var(--text);font-size:0.95rem;line-height:1.65;margin:0 0 18px;max-width:860px;}
+  .spec-toiminnot{margin:0;display:flex;flex-wrap:wrap;gap:10px;}
+  .spec-toiminnot button{cursor:pointer;font-family:inherit;}
+  .ukk{border-top:1px solid var(--border);max-width:860px;}
+  .ukk details{border-bottom:1px solid var(--border);}
+  .ukk summary{cursor:pointer;list-style:none;padding:16px 32px 16px 0;font-weight:700;color:var(--text);position:relative;}
+  .ukk summary::-webkit-details-marker{display:none;}
+  .ukk summary::after{content:"+";position:absolute;right:4px;top:13px;color:var(--accent);font-size:1.2rem;font-weight:400;}
+  .ukk details[open] summary::after{content:"–";}
+  .ukk details p{color:var(--text-dim);margin:0 0 18px;max-width:760px;}
+  .kumppani-linkki{color:var(--text-dim);margin:28px 0 0;}
+
