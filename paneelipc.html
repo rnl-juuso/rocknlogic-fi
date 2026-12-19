@@ -23,17 +23,17 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Service",
-   "name": "PaneeliPC-kosketuspaneeli",
-   "serviceType": "PaneeliPC-kosketuspaneeli",
-   "description": "R’nL Panel on järjestelmäriippumaton PaneeliPC eli kosketuspaneeli rakennusautomaatioon, myös aulan näytöksi. PoE-kosketusnäyttö toimitetaan esikonfiguroituna, ja se toimii selainpohjaisten automaatiojärjestelmien kanssa.",
+   "@type": "Product",
+   "name": "R’nL Panel",
+   "category": "Kosketuspaneeli rakennusautomaatioon",
+   "description": "R’nL Panel on järjestelmäriippumaton PaneeliPC eli 15,6 tuuman kosketuspaneeli rakennusautomaatioon, myös aulan näytöksi. CE-merkitty, EN IEC 62368-1, EN 18031-1/-2, PoE++ (IEEE 802.3bt), etupaneeli IP65.",
    "url": "https://rocknlogic.fi/paneelipc",
-   "areaServed": "FI",
-   "provider": {
+   "image": "https://rocknlogic.fi/rnl-panel.png",
+   "brand": {"@type": "Brand", "name": "R’nL"},
+   "manufacturer": {
     "@type": "Organization",
     "name": "Rock'n Logic Oy",
     "url": "https://rocknlogic.fi/",
-    "telephone": "+358404109997",
     "email": "info@rocknlogic.fi"
    }
   },
@@ -80,9 +80,9 @@
   <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
   <div class="wrap">
     <div class="hero-content">
-      <p class="crumbs"><a href="/">Etusivu</a> / PaneeliPC: kosketuspaneeli rakennusautomaatioon</p>
+      <p class="crumbs"><a href="/">Etusivu</a> / R’nL Panel</p>
       <p class="eyebrow">R’nL Panel</p>
-      <h1>PaneeliPC: kosketuspaneeli rakennusautomaatioon</h1>
+      <h1>Kosketuspaneeli rakennusautomaatioon</h1>
       <p class="lede">R’nL Panel on järjestelmäriippumaton paneeli-PC eli kosketusnäyttö rakennusautomaation paikalliseen käyttöön ja aulan näytöksi. Laite, sovellus ja käyttöönotto samalta toimittajalta.</p>
       <a class="btn" href="/#yhteystiedot" data-umami-event="ota-yhteytta" data-umami-event-sijainti="paneelipc">Ota yhteyttä</a>
     </div>
@@ -95,7 +95,8 @@
         <span class="badge">Saatavilla</span>
         <h2>Ominaisuudet</h2>
         <ul class="feature-list"><li>Järjestelmäriippumaton: selainpohjaiset automaatiojärjestelmät valmistajasta riippumatta</li><li>Suunniteltu vaativaan jatkuvaan käyttöön, 24/7</li><li>Laaja toimintajännite: PoE++, 24 VDC tai 230 VAC verkkolaitteella</li><li>Nopea ja varma käyttöönotto: paneeli näyttää heti, vastaako jokainen järjestelmä</li><li>Lukittu käyttö: vain paneelille määritetyt järjestelmät, asetukset suojattu, ei yhteyttä internetiin</li><li>Upotusasennus 1:1-poraussapluunalla, etupaneeli IP65</li><li>Etähuolto ja kotimainen tuki: päivitykset ja tuki salatulla yhteydellä, kun kohteeseen on etäyhteys</li></ul>
-        <a class="btn-outline" href="/#yhteystiedot" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="paneelipc-sivu">Pyydä tarjous</a> <a class="btn-outline" href="/kayttoonotto" data-umami-event="control-panel-ohje" data-umami-event-sijainti="paneelipc-sivu">Asennusohje</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=31" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="paneelipc-sivu">Esite (PDF)</a>
+        <div class="std-row" aria-label="Standardit"><span class="std"><b>CE</b>RED 2014/53/EU</span><span class="std"><b>Turvallisuus</b>EN IEC 62368-1</span><span class="std"><b>Kyberturva</b>EN 18031-1/-2</span><span class="std"><b>PoE++</b>IEEE 802.3bt</span><span class="std"><b>Etupaneeli</b>IP65</span></div>
+        <a class="btn-outline" href="/#yhteystiedot" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="paneelipc-sivu">Pyydä tarjous</a> <a class="btn-outline" href="/kayttoonotto" data-umami-event="control-panel-ohje" data-umami-event-sijainti="paneelipc-sivu">Asennusohje</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=33" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="paneelipc-sivu">Esite (PDF)</a>
       </div>
       <div class="product-visual"><img class="cp-kuva" src="/rnl-panel.png?v=31" alt="R’nL Panel -kosketuspaneeli, näytöllä kohteen järjestelmät" width="1000" height="675" loading="lazy"></div>
     </div>
@@ -105,7 +106,7 @@
   <div class="wrap">
     <div class="product">
       <div>
-        <span class="badge">Uutta</span>
+        <span class="badge">Käyttötapa</span>
         <h2>Aulanäyttö</h2>
         <p>Sama paneeli toimii aulan, porraskäytävän tai valvomon näyttönä. Siihen valitaan näytettävät sivut, esimerkiksi kiinteistön tilannekuva tai energialukemat, ja paneeli pitää ne esillä ilman käyttäjää.</p>
         <ul class="feature-list"><li>Kirjautuu järjestelmään itse ja uudelleen, jos istunto vanhenee</li><li>Useampi näkymä vaihtuu vuorotellen valitulla välillä</li><li>Näyttö on päällä aikataulun mukaan: aina, arkisin tai omin ajoin</li><li>Näkymä on vain katseltava: kosketus on estetty, ellei sitä erikseen sallita</li><li>Valvoo itse näkymää ja lataa sen uudelleen, jos sivu ei näy oikein</li></ul>
@@ -115,10 +116,46 @@
     </div>
   </div>
 </section>
+<section id="standardit">
+  <div class="wrap">
+    <h2>Tekniset tiedot ja standardit</h2>
+    <p class="section-intro">Paneeli on CE-merkitty radiolaite. Vaatimustenmukaisuus perustuu laitealustan valmistajan testiraportteihin ja vaatimustenmukaisuusvakuutukseen, ja Rock’n Logic vastaa paneelista valmistajana.</p>
+    <div class="spec-grid">
+      <div class="spec">
+        <h3>Tekniset tiedot</h3>
+        <table>
+          <tr><th>Näyttö</th><td>15,6" Full HD, kapasitiivinen kosketus</td></tr>
+          <tr><th>Virransyöttö</th><td>PoE++ (IEEE 802.3bt) tai 24 VDC<small>230 VAC toimitukseen kuuluvalla verkkolaitteella. Tavallinen PoE tai PoE+ ei riitä.</small></td></tr>
+          <tr><th>Verkko</th><td>Ethernet (LAN), WLAN</td></tr>
+          <tr><th>Asennus</th><td>Upotus oveen tai seinään<small>Aukko 404 × 253 mm, syvyys kehyksen takana 47 mm, 1:1-asennussapluuna</small></td></tr>
+          <tr><th>Kotelointi</th><td>Etupaneeli IP65</td></tr>
+          <tr><th>Käyttöympäristö</th><td>Sisätilat, kuiva tila, jatkuva käyttö 24/7</td></tr>
+          <tr><th>Toimitus</th><td>Paneeli, kiinnikkeet, verkkolaite ja asennussapluuna, sovellus asennettuna</td></tr>
+          <tr><th>Takuu</th><td>12 kuukautta toimituspäivästä</td></tr>
+          <tr><th>Tietoturvapäivitykset</th><td>Vähintään 5 vuotta toimituksesta</td></tr>
+        </table>
+      </div>
+      <div class="spec">
+        <h3>Standardit ja vaatimustenmukaisuus</h3>
+        <table>
+          <tr><th>CE-merkintä</th><td>Radiolaitedirektiivi 2014/53/EU<br>RoHS-direktiivi 2011/65/EU ja (EU) 2015/863</td></tr>
+          <tr><th>Sähköturvallisuus</th><td>EN IEC 62368-1:2020 + A11:2020</td></tr>
+          <tr><th>Sähkömagneettinen yhteensopivuus</th><td>ETSI EN 301 489-1 ja -17<br>EN 55032, EN 55035<br>EN IEC 61000-3-2, EN 61000-3-3</td></tr>
+          <tr><th>Radio</th><td>EN 300 328 (2,4 GHz)<br>ETSI EN 301 893 (5 GHz)</td></tr>
+          <tr><th>Radiotaajuinen altistus</th><td>EN IEC 62311:2020</td></tr>
+          <tr><th>Kyberturvallisuus</th><td>EN 18031-1:2024 ja EN 18031-2:2024<small>Radiolaitedirektiivin kyberturvavaatimukset (asetus (EU) 2022/30). R’nL Panel -sovellus on suunniteltu samojen vaatimusten mukaisesti.</small></td></tr>
+          <tr><th>Materiaalit</th><td>EN IEC 63000:2018 (RoHS)<br>REACH-asetus (EY) N:o 1907/2006</td></tr>
+          <tr><th>Virransyöttö</th><td>IEEE 802.3bt (PoE++)</td></tr>
+        </table>
+      </div>
+    </div>
+    <p class="spec-note">EU-vaatimustenmukaisuusvakuutus, ohjeet, turvallisuustiedot, tietoturvakäytäntö ja ohjelmistoluettelo (SBOM) ovat <a href="/panel/dokumentit/">dokumenttisivulla</a>.</p>
+  </div>
+</section>
 <section>
   <div class="wrap">
     <div class="prose">
-      <h2>Mihin PaneeliPC sopii</h2>
+      <h2>Mihin R’nL Panel sopii</h2>
       <p>Kosketuspaneeli tuo rakennusautomaation käyttöliittymän sinne, missä sitä tarvitaan: tekniseen tilaan, IV-konehuoneeseen, aulaan tai huoltohenkilöstön käyttöön. Valvomoa ei tarvitse avata erillisellä tietokoneella.</p>
       <p>Paneeliin määritetään valmiiksi kohteen nimi ja ne järjestelmät, joita sillä käytetään, ja paneeli näyttää heti, vastaako jokainen järjestelmä. Paneeli pysyy siinä käytössä, johon se on tarkoitettu, eikä käyttäjä pääse vahingossa laitteen muihin asetuksiin.</p>
       <p>Koska sama toimittaja hoitaa sekä laitteen että automaatiointegraation, kosketusnäytön käyttöönotossa ei tarvita erillisiä välikäsiä.</p>

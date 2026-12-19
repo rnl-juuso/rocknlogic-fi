@@ -276,7 +276,11 @@
   .about p{color:var(--text-dim);margin:0 0 14px;max-width:680px;}
   .tag-heading{color:var(--text-dim);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;margin:20px 0 10px;}
   .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:0;}
-  .tag{
+  .std-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;}
+ .std{display:inline-block;border:1px solid var(--border);background:var(--bg-alt);color:var(--text);font-size:0.74rem;font-weight:700;letter-spacing:0.04em;padding:5px 10px;}
+ .std b{color:var(--accent);font-weight:700;margin-right:4px;}
+ .std-link{display:inline-block;font-size:0.88rem;margin:0 0 24px;}
+ .tag{
     background:var(--bg-alt);border:1px solid var(--border);color:var(--text-dim);
     padding:6px 14px;font-size:0.82rem;letter-spacing:0.02em;
   }
@@ -484,7 +488,7 @@
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M10 18h4"/></svg></div>
         <div>
           <h3>R’nL Panel: käyttöpaneeli ja aulanäyttö</h3>
-          <p>Oma kosketuspaneeli rakennusautomaatioon, myös aulan näytöksi: laite, sovellus ja integraatio samalta toimittajalta. <a href="#paneelipc" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="palvelut-kortti">Tutustu tuotteeseen →</a></p>
+          <p>Oma kosketuspaneeli rakennusautomaatioon, myös aulan näytöksi: laite, sovellus ja integraatio samalta toimittajalta. <a href="/paneelipc" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="palvelut-kortti">Tutustu tuotteeseen →</a></p>
         </div>
       </div>
     </div>
@@ -511,9 +515,11 @@
         <ul class="feature-list">
           <li>Järjestelmäriippumaton: selainpohjaiset automaatiojärjestelmät valmistajasta riippumatta</li><li>Suunniteltu vaativaan jatkuvaan käyttöön, 24/7</li><li>Laaja toimintajännite: PoE++, 24 VDC tai 230 VAC verkkolaitteella</li><li>Nopea ja varma käyttöönotto: paneeli näyttää heti, vastaako jokainen järjestelmä</li><li>Lukittu käyttö: vain paneelille määritetyt järjestelmät, asetukset suojattu, ei yhteyttä internetiin</li><li>Upotusasennus 1:1-poraussapluunalla, etupaneeli IP65</li><li>Etähuolto ja kotimainen tuki: päivitykset ja tuki salatulla yhteydellä, kun kohteeseen on etäyhteys</li>
         </ul>
-        <div class="tulossa"><span class="badge">Uutta</span><h3>Aulanäyttö</h3><p>Sama paneeli toimii aulan tai valvomon näyttönä: se kirjautuu järjestelmään itse, pitää valitut näkymät esillä ja vaihtaa niitä vuorotellen. Näyttö pimenee aikataulun mukaan, ja näkymä on vain katseltava, joten ohikulkija ei pääse muuttamaan mitään.</p></div>
+        <div class="tulossa"><span class="badge">Käyttötapa</span><h3>Aulanäyttö</h3><p>Sama paneeli toimii aulan tai valvomon näyttönä: se kirjautuu järjestelmään itse, pitää valitut näkymät esillä ja vaihtaa niitä vuorotellen. Näyttö pimenee aikataulun mukaan, ja näkymä on vain katseltava, joten ohikulkija ei pääse muuttamaan mitään.</p></div>
+        <div class="std-row" aria-label="Standardit"><span class="std"><b>CE</b>RED 2014/53/EU</span><span class="std"><b>Turvallisuus</b>EN IEC 62368-1</span><span class="std"><b>Kyberturva</b>EN 18031-1/-2</span><span class="std"><b>PoE++</b>IEEE 802.3bt</span><span class="std"><b>Etupaneeli</b>IP65</span></div>
+        <a class="std-link" href="/paneelipc#standardit" data-umami-event="control-panel-standardit" data-umami-event-sijainti="tuote-osio">Tekniset tiedot ja standardit →</a><br>
         <a class="btn-outline" href="#yhteystiedot" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="tuote-osio">Pyydä tarjous</a>
-        <a class="btn-outline" href="/kayttoonotto" data-umami-event="control-panel-ohje" data-umami-event-sijainti="tuote-osio">Asennusohje</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=31" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="tuote-osio">Esite (PDF)</a>
+        <a class="btn-outline" href="/kayttoonotto" data-umami-event="control-panel-ohje" data-umami-event-sijainti="tuote-osio">Asennusohje</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=33" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="tuote-osio">Esite (PDF)</a>
       </div>
       <div class="product-visual"><img class="cp-kuva" src="/rnl-panel.png?v=31" alt="R’nL Panel -kosketuspaneeli, näytöllä kohteen järjestelmät" width="1000" height="675" loading="lazy"></div>
     </div>
@@ -522,7 +528,7 @@
 
 <section id="prosessi">
   <div class="wrap">
-    <h2 class="reveal">Näin työskentelen</h2>
+    <h2 class="reveal">Näin työ etenee</h2>
     <p class="section-intro reveal">Selkeä prosessi alusta loppuun: tiedät etukäteen, mitä tehdään, mitä se maksaa ja mitä saat.</p>
     <div class="grid">
       <div class="card reveal">
