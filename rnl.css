@@ -375,11 +375,15 @@
   .spec-note{color:var(--text-dim);font-size:0.85rem;margin:18px 0 0;max-width:760px;}
   .std-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;}
   .std{display:inline-block;border:1px solid var(--border);background:var(--bg-alt);color:var(--text);
-    font-size:0.74rem;font-weight:700;letter-spacing:0.04em;padding:5px 10px;}
+    font-size:0.74rem;font-weight:700;letter-spacing:0.04em;padding:5px 10px;white-space:nowrap;}
   .std b{color:var(--accent);font-weight:700;margin-right:4px;}
   @media (max-width:560px){
     .spec{padding:20px 18px;}
     .spec th,.spec td{display:block;width:auto;padding:0;}
     .spec th{padding-top:10px;font-size:0.8rem;}
     .spec td{padding:2px 0 10px;border-top:none;}
+  }
+  .nw{white-space:nowrap;}
+  @media (max-width:520px){
+    .product .btn-outline{display:block;text-align:center;margin:0 0 10px;}
   }
