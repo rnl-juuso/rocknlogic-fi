@@ -24,7 +24,6 @@ nav a.nav-nappi:hover{color:#0a141d;background:#a9c7e6;}
 .esim{text-align:center;color:#7f8891;font-size:.84rem;margin:6px 0 0;}
 
 .sivu .hero h1{text-transform:none;}
-.hero-merkki{display:none;}
 .sivu .card h3{font-family:"Chakra Petch",Arial,sans-serif;font-size:1.22rem;font-weight:600;color:#fff;margin:0 0 14px;}
 .sivu .grid{margin-top:34px;}
 .sivu .grid .feature-list{margin:0;}
@@ -77,7 +76,6 @@ nav a.nav-nappi:hover{color:#0a141d;background:#a9c7e6;}
   .tiedot{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:48px;}
 }
 @media (max-width:860px){
-  .hero-merkki{display:block;width:190px;height:auto;margin:0 auto 34px;}
   .grid-2{grid-template-columns:minmax(0,1fr);}
   .yhteys .contact-form{padding:26px 20px;}
 }
