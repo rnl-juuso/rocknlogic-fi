@@ -17,8 +17,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/rnl.css?v=2">
-<link rel="stylesheet" href="/rnl-panel.css?v=3">
+<link rel="stylesheet" href="/rnl.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -62,7 +61,7 @@
 <script defer src="https://cloud.umami.is/script.js" data-website-id="42bd64be-528b-48d9-8e58-5ce0d96f5cec"></script>
 <style>.tulossa{margin:6px 0 26px;padding:16px 18px;border:1px solid var(--border,#23272d);background:var(--card,#161a1f);}.tulossa h3{margin:8px 0 6px;font-size:1rem;}.tulossa p{margin:0;color:var(--text-dim,#93999f);font-size:.93rem;}.cp-kuva{width:100%;height:auto;display:block;}.video-kehys{margin:0}.cp-video{width:100%;height:auto;display:block;border:10px solid #1b1f24;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.45);background:#0a0c0f}.video-kehys figcaption{color:var(--text-dim,#93999f);font-size:.85rem;margin-top:10px}</style>
 </head>
-<body class="sivu alasivu">
+<body>
 <a class="skip-link" href="#main-content">Siirry sisältöön</a>
 <header>
   <div class="wrap">
@@ -70,40 +69,38 @@
       <img class="logo-tunnus" src="/rnl-tunnus.svg" alt="Rock'n Logic. Less magic. More logic." width="190" height="44">
     </a>
     <nav aria-label="Päävalikko">
-      <a href="/panel/" class="nav-cp">Tekniset tiedot</a>
+      <a href="/#panel" class="nav-cp">R’nL Panel</a>
       <a href="/panel/kumppanit/">Kumppaneille</a>
-      <a href="/?aihe=tarjous#yhteystiedot" class="nav-nappi" data-umami-event="pyyda-tarjous" data-umami-event-sijainti="valikko">Pyydä tarjous</a>
+      <a href="/#meista" class="nav-meista">Meistä</a>
+      <a href="/#yhteystiedot">Yhteystiedot</a>
     </nav>
   </div>
 </header>
 <main id="main-content">
-<section class="hero tuote-yla">
-  <div class="wrap kaksi">
-    <div>
+<section class="hero">
+  <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
+  <div class="wrap">
+    <div class="hero-content">
       <p class="crumbs"><a href="/">Etusivu</a> / R’nL Panel</p>
-      <h1><span class="yksi">R’nL Panel</span></h1>
-      <p class="lede">15,6 tuuman kosketuspaneeli rakennusautomaation käyttöön ja aulan näytöksi. Toimii selainpohjaisten järjestelmien kanssa valmistajasta riippumatta.</p>
-      <div class="napit"><a class="btn" href="/?aihe=tarjous#yhteystiedot" data-umami-event="pyyda-tarjous" data-umami-event-sijainti="panel">Pyydä tarjous</a><a class="btn-outline" href="/?aihe=laina#yhteystiedot" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="panel">Lainaa kokeiluun</a></div>
-    </div>
-    <div>
-      <div class="paneeli"><img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156"><div class="ruutu"><img src="/kuvat/ruutu-aloitus.webp" alt="R’nL Panelin aloitussivu, jolta kohteen järjestelmät avataan" width="1440" height="810"></div></div>
+      <p class="eyebrow">R’nL Panel</p>
+      <h1>Kosketuspaneeli rakennusautomaatioon</h1>
+      <p class="lede">R’nL Panel on järjestelmäriippumaton kosketuspaneeli rakennusautomaation paikalliseen käyttöön ja aulan näytöksi. Laite, sovellus ja käyttöönotto samalta toimittajalta.</p>
+      <a class="btn" href="/#yhteystiedot" data-umami-event="ota-yhteytta" data-umami-event-sijainti="panel">Ota yhteyttä</a>
     </div>
   </div>
 </section>
-<section class="osaa">
+<section>
   <div class="wrap">
-    <h2>Mitä paneeli tekee</h2>
-    <p class="section-intro">R’nL Panel on näyttölaite. Se näyttää automaatiojärjestelmän grafiikat sellaisina kuin urakoitsija on ne tehnyt.</p>
-    <dl class="osaaminen">
-      <div><dt>Kokoaa järjestelmät</dt><dd>Kohteen järjestelmät avataan aloitussivulta omilla nimillään. Käyttöönotossa paneeli näyttää heti, vastaako jokainen.</dd></div>
-      <div><dt>Näyttää historian rinnalla</dt><dd>Kun automaatiojärjestelmä avaa historian omaan ikkunaan, se asettuu prosessikuvan viereen. Jakoa voi säätää ja käyrää zoomata.</dd></div>
-      <div><dt>Pysyy lukittuna</dt><dd>Käyttäjä pääsee vain paneeliin lisättyihin järjestelmiin. Asetukset ovat koodin takana.</dd></div>
-      <div><dt>Toipuu itse</dt><dd>Sähkökatkon jälkeen paneeli käynnistyy aloitussivulle. Jumittuneen sivun se lataa uudelleen.</dd></div>
-      <div><dt>Toimii ilman internetiä</dt><dd>Paneeli tarvitsee vain yhteyden kohteen järjestelmiin. Etähuolto avataan kiinteistön luvalla kahdeksi tunniksi kerrallaan.</dd></div>
-      <div><dt>Sopii keskuksen oveen ja seinään</dt><dd>Asennusaukko tehdään mukana tulevan 1:1-sapluunan mukaan. Virta PoE++:sta, 24 VDC:stä tai verkkolaitteelta.</dd></div>
-    </dl>
-    <div class="std-row" aria-label="Standardit"><span class="std"><b>CE</b>RED 2014/53/EU</span><span class="std"><b>Turvallisuus</b>EN IEC 62368-1</span><span class="std"><b>Kyberturva</b>EN 18031-1/-2</span><span class="std"><b>PoE++</b>IEEE 802.3bt</span><span class="std"><b>Etupaneeli</b>IP65</span></div>
-    <div class="napit"><a class="btn-outline" href="/rnl-panel-esite.pdf?v=35" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="panel-sivu">Esite (PDF)</a><a class="btn-outline" href="/kayttoonotto" data-umami-event="control-panel-ohje" data-umami-event-sijainti="panel-sivu">Asennusohje</a></div>
+    <div class="product">
+      <div>
+        <span class="badge">Saatavilla</span>
+        <h2>Ominaisuudet</h2>
+        <ul class="feature-list"><li>Järjestelmäriippumaton: selainpohjaiset automaatiojärjestelmät valmistajasta riippumatta</li><li>Suunniteltu vaativaan jatkuvaan käyttöön, 24/7</li><li>Laaja toimintajännite: PoE++, 24 VDC tai 230 VAC verkkolaitteella</li><li>Nopea ja varma käyttöönotto: paneeli näyttää heti, vastaako jokainen järjestelmä</li><li>Lukittu käyttö: vain paneelille määritetyt järjestelmät, asetukset suojattu, ei yhteyttä internetiin</li><li>Upotusasennus 1:1-poraussapluunalla, etupaneeli IP65</li><li>Etähuolto ja kotimainen tuki: päivitykset ja tuki salatulla yhteydellä, kun kohteeseen on etäyhteys</li></ul>
+        <div class="std-row" aria-label="Standardit"><span class="std"><b>CE</b>RED 2014/53/EU</span><span class="std"><b>Turvallisuus</b>EN IEC 62368-1</span><span class="std"><b>Kyberturva</b>EN 18031-1/-2</span><span class="std"><b>PoE++</b>IEEE 802.3bt</span><span class="std"><b>Etupaneeli</b>IP65</span></div>
+        <a class="btn-outline" href="/#yhteystiedot" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="panel-sivu">Pyydä tarjous</a> <a class="btn-outline" href="/kayttoonotto" data-umami-event="control-panel-ohje" data-umami-event-sijainti="panel-sivu">Asennusohje</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=35" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="panel-sivu">Esite (PDF)</a>
+      </div>
+      <div class="product-visual"><img class="cp-kuva" src="/rnl-panel.png?v=31" alt="R’nL Panel -kosketuspaneeli, näytöllä kohteen järjestelmät" width="1000" height="675" loading="lazy"></div>
+    </div>
   </div>
 </section>
 <section>
@@ -112,13 +109,13 @@
       <div>
         <span class="badge">Käyttötapa</span>
         <h2>Aulanäyttö</h2>
-        <p>Sama paneeli toimii aulan, porraskäytävän tai valvomon näyttönä. Siihen valitaan näytettävät sivut automaatiojärjestelmästä, esimerkiksi kiinteistön tilannekuva tai energialukemat, ja paneeli pitää ne esillä ilman käyttäjää.</p>
+        <p>Sama paneeli toimii aulan, porraskäytävän tai valvomon näyttönä. Siihen valitaan näytettävät sivut, esimerkiksi kiinteistön tilannekuva tai energialukemat, ja paneeli pitää ne esillä ilman käyttäjää.</p>
         <ul class="feature-list"><li>Kirjautuu järjestelmään itse ja uudelleen, jos istunto vanhenee</li><li>Useampi näkymä vaihtuu vuorotellen valitulla välillä</li><li>Näyttö on päällä aikataulun mukaan: aina, arkisin tai omin ajoin</li><li>Näkymä on vain katseltava: kosketus on estetty, ellei sitä erikseen sallita</li><li>Valvoo itse näkymää ja lataa sen uudelleen, jos sivu ei näy oikein</li></ul>
         <p>Aulanäyttö on saman paneelin käyttötapa, ei erillinen laite. Näkymiin suositellaan järjestelmään omaa käyttäjää, jolla on vain lukuoikeus.</p>
       </div>
       <figure class="video-kehys">
         <video class="cp-video" src="/rnl-panel-aulanaytto.mp4?v=2" poster="/rnl-panel-aulanaytto-video.jpg?v=2" autoplay muted loop playsinline preload="none" width="1280" height="720" aria-label="R’nL Panel aulanäyttönä: kirjautuu itse, vaihtaa näkymiä ja palautuu sähkökatkosta"></video>
-        <figcaption>Videossa on esimerkkinäkymiä. Kohteen omat näkymät toteuttaa automaatiourakoitsija, eivätkä ne kuulu paneelin toimitukseen.</figcaption>
+        <figcaption>Paneelin oma näyttö: kirjautuu itse, vaihtaa näkymiä ja palautuu sähkökatkosta. Esimerkkidata.</figcaption>
       </figure>
     </div>
   </div>
@@ -138,7 +135,7 @@
           <tr><th>Asennus</th><td>Upotus oveen tai seinään<small>Aukko <span class="nw">404 × 253 mm</span>, syvyys kehyksen takana <span class="nw">47 mm</span>, <span class="nw">1:1-asennussapluuna</span></small></td></tr>
           <tr><th>Kotelointi</th><td>Etupaneeli IP65</td></tr>
           <tr><th>Käyttöympäristö</th><td>Sisätilat, kuiva tila, jatkuva käyttö 24/7</td></tr>
-          <tr><th>Toimitus</th><td>Paneeli, kiinnikkeet, verkkolaite ja asennussapluuna, sovellus&nbsp;asennettuna<small>Automaatiojärjestelmän grafiikat eivät kuulu toimitukseen.</small></td></tr>
+          <tr><th>Toimitus</th><td>Paneeli, kiinnikkeet, verkkolaite ja asennussapluuna, sovellus&nbsp;asennettuna</td></tr>
           <tr><th>Takuu</th><td><span class="nw">12 kuukautta</span> toimituspäivästä</td></tr>
           <tr><th>Tietoturvapäivitykset</th><td>Vähintään <span class="nw">5 vuotta</span> toimituksesta</td></tr>
         </table>
@@ -175,7 +172,6 @@
   <div class="wrap">
     <h2>Kysymyksiä ja vastauksia</h2>
     <div class="ukk">
-      <details><summary>Kuuluvatko grafiikat paneelin toimitukseen?</summary><p>Eivät. Paneeli on näyttölaite, joka avaa kohteen automaatiojärjestelmän oman käyttöliittymän. Grafiikat, säädöt, hälytykset ja historiat toteuttaa automaatiourakoitsija järjestelmään.</p></details>
       <details><summary>Tarvitseeko paneeli internetyhteyden?</summary><p>Ei. Paneeli avaa kohteen järjestelmät suoraan kohteen omassa verkossa, eikä se ota yhteyttä ulos. Internetiä tarvitaan vain etähuoltoon, jonka kiinteistö sallii paneelin asetuksista kahdeksi tunniksi kerrallaan.</p></details>
       <details><summary>Minkä automaatiojärjestelmien kanssa paneeli toimii?</summary><p>Järjestelmien kanssa, joiden käyttöliittymä avautuu selaimella (http tai https), valmistajasta riippumatta. Paneeli näyttää käyttöönotossa heti, vastaako jokainen järjestelmä. Kerro kohteen järjestelmät, niin varmistamme sopivuuden ennen tilausta.</p></details>
       <details><summary>Mitä tapahtuu sähkökatkon jälkeen?</summary><p>Paneeli käynnistyy suoraan R’nL Panelin aloitussivulle. Paneeli on käyttöliittymä, ei säädin: kohteen säätö ja hälytykset toimivat automaatiojärjestelmässä paneelista riippumatta.</p></details>
@@ -189,12 +185,18 @@
 </section>
 <section>
   <div class="wrap">
+    <div class="prose">
+      <h2>Mihin R’nL Panel sopii</h2>
+      <p>Kosketuspaneeli tuo rakennusautomaation käyttöliittymän sinne, missä sitä tarvitaan: tekniseen tilaan, IV-konehuoneeseen, aulaan tai huoltohenkilöstön käyttöön. Valvomoa ei tarvitse avata erillisellä tietokoneella.</p>
+      <p>Paneeliin määritetään valmiiksi kohteen nimi ja ne järjestelmät, joita sillä käytetään, ja paneeli näyttää heti, vastaako jokainen järjestelmä. Paneeli pysyy siinä käytössä, johon se on tarkoitettu, eikä käyttäjä pääse vahingossa laitteen muihin asetuksiin.</p>
+      <p>Laite, sovellus ja tuki tulevat samalta toimittajalta.</p>
+    </div>
     <div class="inline-cta">
       <div>
-        <h2>Kokeile paneelia omassa kohteessasi</h2>
-        <p class="teksti">Lainaamme paneelin kohteeseesi. Kerro, mitä automaatiojärjestelmiä siellä on.</p>
+        <h3>Kysy tarjous tai kerro tarpeesta</h3>
+        <p><a href="mailto:myynti@rocknlogic.fi">myynti@rocknlogic.fi</a></p>
       </div>
-      <a class="btn" href="/?aihe=laina#yhteystiedot" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="panel-cta">Lainaa paneeli →</a>
+      <a class="btn" href="/#yhteystiedot" data-umami-event="ota-yhteytta" data-umami-event-sijainti="panel-cta">Ota yhteyttä →</a>
     </div>
     <p class="kumppani-linkki">Urakoitsija tai huoltoyhtiö? <a href="/panel/kumppanit/" data-umami-event="kumppanit" data-umami-event-sijainti="panel">Katso kumppaneille →</a></p>
   </div>
