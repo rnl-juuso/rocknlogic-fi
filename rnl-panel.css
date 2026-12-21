@@ -70,9 +70,43 @@ nav a.nav-nappi:hover{color:#0a141d;background:#a9c7e6;}
 .tuote-yla .kaksi{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;}
 .sivu .tuote-yla h1,.sivu .tuote-yla .lede{text-align:left;margin-left:0;}
 
+/* Sovellussivu */
+.ruutukuva,.kaavio{width:100%;height:auto;display:block;}
+.ruutukuva{background:#0a0c0f;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);}
+.rivi .kaksi{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);}
+.rivi .kaanto{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);}
+.rivi .kaanto > div:first-child{order:2;}
+.kaavio .k0{fill:#11161c;stroke:#2b3641;stroke-width:1.5;}
+.kaavio .k1{fill:#171e26;stroke:#33404d;}
+.kaavio .k2{stroke:var(--accent);stroke-width:2;}
+.kaavio .k3{fill:var(--accent);}
+.kaavio .k4{fill:none;stroke:var(--kirkas);stroke-width:2.5;}
+.kaavio .k5{fill:none;stroke:#465564;}
+.kaavio .k6{fill:var(--accent);}
+.kaavio .k7{fill:#11161c;stroke:var(--accent);stroke-width:2;}
+.kaavio text{font:600 19px "Chakra Petch",Arial,sans-serif;fill:#dbe9f7;}
+.kaavio text.v{fill:#98a4b0;font-size:17px;font-weight:400;}
+.kaavio text.t{fill:#0a141d;}
+.sivu.alasivu .luvut-osio{padding:56px 0;}
+.luvut{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin:0;}
+.luvut dt{font:700 clamp(1.7rem,3vw,2.5rem)/1.1 "Chakra Petch",Arial,sans-serif;color:var(--accent);margin:0 0 8px;}
+.luvut dd{margin:0;color:#b3bac2;line-height:1.5;}
+.vertailu-kehys{overflow-x:auto;margin-top:30px;}
+.vertailu{width:100%;border-collapse:collapse;text-align:left;}
+.vertailu th,.vertailu td{padding:16px 18px;border-bottom:1px solid var(--viiva);vertical-align:top;}
+.vertailu thead th{font:600 1.08rem "Chakra Petch",Arial,sans-serif;color:#aab4be;}
+.vertailu thead th:last-child{color:var(--accent);}
+.vertailu tbody th{color:#98a1aa;font-weight:400;width:22%;}
+.vertailu td{color:#98a1aa;}.vertailu td:last-child{color:#fff;background:#161c23;}
+.piilo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+.omasovellus .kaksi{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:64px;}
+.omasovellus .feature-list{margin:0 0 28px;}
+
 @media (max-width:1000px){
-  .kaksi,.tuote .kaksi,.asennus .kaksi,.tuote-yla .kaksi{grid-template-columns:minmax(0,1fr);gap:40px;}
+  .kaksi,.tuote .kaksi,.asennus .kaksi,.tuote-yla .kaksi,.omasovellus .kaksi,.rivi .kaksi,.rivi .kaanto{grid-template-columns:minmax(0,1fr);gap:40px;}
   .sivu section:not(.hero){padding:64px 0;}
+  .rivi .kaanto > div:first-child{order:0;}
+  .luvut{grid-template-columns:repeat(2,minmax(0,1fr));}
   .tiedot{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:48px;}
 }
 @media (max-width:860px){
@@ -80,3 +114,12 @@ nav a.nav-nappi:hover{color:#0a141d;background:#a9c7e6;}
   .yhteys .contact-form{padding:26px 20px;}
 }
 @media (max-width:640px){header nav a.nav-nappi{position:absolute;right:24px;top:14px;padding:9px 12px;}}
+@media (max-width:640px){
+  .vertailu thead{display:none;}
+  .vertailu,.vertailu tbody,.vertailu tr,.vertailu tbody th,.vertailu td{display:block;width:auto;}
+  .vertailu tr{padding:0 0 22px;}
+  .vertailu tbody th{padding:0 0 8px;border:0;font:600 1.1rem "Chakra Petch",Arial,sans-serif;color:#fff;}
+  .vertailu td{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:10px 12px;border:0;}
+  .vertailu td::before{content:attr(data-n);color:#7f8a95;}
+  .vertailu td:last-child::before{color:var(--accent);}
+}
