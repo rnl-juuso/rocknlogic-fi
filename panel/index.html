@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/rnl.css?v=2">
-<link rel="stylesheet" href="/rnl-panel.css?v=1">
+<link rel="stylesheet" href="/rnl-panel.css?v=2">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -86,17 +86,17 @@
       <div class="napit"><a class="btn" href="/?aihe=tarjous#yhteystiedot" data-umami-event="pyyda-tarjous" data-umami-event-sijainti="panel">Pyydä tarjous</a><a class="btn-outline" href="/?aihe=laina#yhteystiedot" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="panel">Lainaa kokeiluun</a></div>
     </div>
     <div>
-      <div class="paneeli"><img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156"><div class="ruutu"><img src="/kuvat/ruutu-historia.webp" alt="Ilmanvaihtokoneen prosessikuva ja tuloilman lämpötilan historia rinnakkain" width="1440" height="810"></div></div>
-      <p class="esim">Näkymissä on esimerkkikohteen tietoja.</p>
+      <div class="paneeli"><img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156"><div class="ruutu"><img src="/kuvat/ruutu-aloitus.webp" alt="R’nL Panelin aloitussivu, jolta kohteen järjestelmät avataan" width="1440" height="810"></div></div>
     </div>
   </div>
 </section>
 <section class="osaa">
   <div class="wrap">
     <h2>Mitä paneeli tekee</h2>
+    <p class="section-intro">R’nL Panel on näyttölaite. Se näyttää automaatiojärjestelmän grafiikat sellaisina kuin urakoitsija on ne tehnyt.</p>
     <dl class="osaaminen">
       <div><dt>Kokoaa järjestelmät</dt><dd>Kohteen järjestelmät avataan aloitussivulta omilla nimillään. Käyttöönotossa paneeli näyttää heti, vastaako jokainen.</dd></div>
-      <div><dt>Näyttää historian rinnalla</dt><dd>Kun järjestelmä avaa historian omaan ikkunaan, se asettuu prosessikuvan viereen. Jakoa voi säätää ja käyrää zoomata.</dd></div>
+      <div><dt>Näyttää historian rinnalla</dt><dd>Kun automaatiojärjestelmä avaa historian omaan ikkunaan, se asettuu prosessikuvan viereen. Jakoa voi säätää ja käyrää zoomata.</dd></div>
       <div><dt>Pysyy lukittuna</dt><dd>Käyttäjä pääsee vain paneeliin lisättyihin järjestelmiin. Asetukset ovat koodin takana.</dd></div>
       <div><dt>Toipuu itse</dt><dd>Sähkökatkon jälkeen paneeli käynnistyy aloitussivulle. Jumittuneen sivun se lataa uudelleen.</dd></div>
       <div><dt>Toimii ilman internetiä</dt><dd>Paneeli tarvitsee vain yhteyden kohteen järjestelmiin. Etähuolto avataan kiinteistön luvalla kahdeksi tunniksi kerrallaan.</dd></div>
@@ -112,13 +112,13 @@
       <div>
         <span class="badge">Käyttötapa</span>
         <h2>Aulanäyttö</h2>
-        <p>Sama paneeli toimii aulan, porraskäytävän tai valvomon näyttönä. Siihen valitaan näytettävät sivut, esimerkiksi kiinteistön tilannekuva tai energialukemat, ja paneeli pitää ne esillä ilman käyttäjää.</p>
+        <p>Sama paneeli toimii aulan, porraskäytävän tai valvomon näyttönä. Siihen valitaan näytettävät sivut automaatiojärjestelmästä, esimerkiksi kiinteistön tilannekuva tai energialukemat, ja paneeli pitää ne esillä ilman käyttäjää.</p>
         <ul class="feature-list"><li>Kirjautuu järjestelmään itse ja uudelleen, jos istunto vanhenee</li><li>Useampi näkymä vaihtuu vuorotellen valitulla välillä</li><li>Näyttö on päällä aikataulun mukaan: aina, arkisin tai omin ajoin</li><li>Näkymä on vain katseltava: kosketus on estetty, ellei sitä erikseen sallita</li><li>Valvoo itse näkymää ja lataa sen uudelleen, jos sivu ei näy oikein</li></ul>
         <p>Aulanäyttö on saman paneelin käyttötapa, ei erillinen laite. Näkymiin suositellaan järjestelmään omaa käyttäjää, jolla on vain lukuoikeus.</p>
       </div>
       <figure class="video-kehys">
         <video class="cp-video" src="/rnl-panel-aulanaytto.mp4?v=2" poster="/rnl-panel-aulanaytto-video.jpg?v=2" autoplay muted loop playsinline preload="none" width="1280" height="720" aria-label="R’nL Panel aulanäyttönä: kirjautuu itse, vaihtaa näkymiä ja palautuu sähkökatkosta"></video>
-        <figcaption>Paneelin oma näyttö: kirjautuu itse, vaihtaa näkymiä ja palautuu sähkökatkosta. Esimerkkidata.</figcaption>
+        <figcaption>Videossa on esimerkkinäkymiä. Kohteen omat näkymät toteuttaa automaatiourakoitsija, eivätkä ne kuulu paneelin toimitukseen.</figcaption>
       </figure>
     </div>
   </div>
@@ -138,7 +138,7 @@
           <tr><th>Asennus</th><td>Upotus oveen tai seinään<small>Aukko <span class="nw">404 × 253 mm</span>, syvyys kehyksen takana <span class="nw">47 mm</span>, <span class="nw">1:1-asennussapluuna</span></small></td></tr>
           <tr><th>Kotelointi</th><td>Etupaneeli IP65</td></tr>
           <tr><th>Käyttöympäristö</th><td>Sisätilat, kuiva tila, jatkuva käyttö 24/7</td></tr>
-          <tr><th>Toimitus</th><td>Paneeli, kiinnikkeet, verkkolaite ja asennussapluuna, sovellus&nbsp;asennettuna</td></tr>
+          <tr><th>Toimitus</th><td>Paneeli, kiinnikkeet, verkkolaite ja asennussapluuna, sovellus&nbsp;asennettuna<small>Automaatiojärjestelmän grafiikat eivät kuulu toimitukseen.</small></td></tr>
           <tr><th>Takuu</th><td><span class="nw">12 kuukautta</span> toimituspäivästä</td></tr>
           <tr><th>Tietoturvapäivitykset</th><td>Vähintään <span class="nw">5 vuotta</span> toimituksesta</td></tr>
         </table>
@@ -175,6 +175,7 @@
   <div class="wrap">
     <h2>Kysymyksiä ja vastauksia</h2>
     <div class="ukk">
+      <details><summary>Kuuluvatko grafiikat paneelin toimitukseen?</summary><p>Eivät. Paneeli on näyttölaite, joka avaa kohteen automaatiojärjestelmän oman käyttöliittymän. Grafiikat, säädöt, hälytykset ja historiat toteuttaa automaatiourakoitsija järjestelmään.</p></details>
       <details><summary>Tarvitseeko paneeli internetyhteyden?</summary><p>Ei. Paneeli avaa kohteen järjestelmät suoraan kohteen omassa verkossa, eikä se ota yhteyttä ulos. Internetiä tarvitaan vain etähuoltoon, jonka kiinteistö sallii paneelin asetuksista kahdeksi tunniksi kerrallaan.</p></details>
       <details><summary>Minkä automaatiojärjestelmien kanssa paneeli toimii?</summary><p>Järjestelmien kanssa, joiden käyttöliittymä avautuu selaimella (http tai https), valmistajasta riippumatta. Paneeli näyttää käyttöönotossa heti, vastaako jokainen järjestelmä. Kerro kohteen järjestelmät, niin varmistamme sopivuuden ennen tilausta.</p></details>
       <details><summary>Mitä tapahtuu sähkökatkon jälkeen?</summary><p>Paneeli käynnistyy suoraan R’nL Panelin aloitussivulle. Paneeli on käyttöliittymä, ei säädin: kohteen säätö ja hälytykset toimivat automaatiojärjestelmässä paneelista riippumatta.</p></details>
@@ -190,7 +191,7 @@
   <div class="wrap">
     <div class="inline-cta">
       <div>
-        <h2>Kokeile ennen kuin ostat.</h2>
+        <h2>Kokeile paneelia omassa kohteessasi</h2>
         <p class="teksti">Lainaamme paneelin kohteeseesi. Kerro, mitä automaatiojärjestelmiä siellä on.</p>
       </div>
       <a class="btn" href="/?aihe=laina#yhteystiedot" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="panel-cta">Lainaa paneeli →</a>
