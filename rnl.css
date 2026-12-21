@@ -401,3 +401,25 @@
   .ukk details p{color:var(--text-dim);margin:0 0 18px;max-width:760px;}
   .kumppani-linkki{color:var(--text-dim);margin:28px 0 0;}
 
+  /* Paneeli yläosassa, ennen ja nyt, suuri kuva (22.12.2026) */
+  .hero-paneeli{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;}
+  .hero-paneeli h1{font-size:clamp(1.9rem,3.6vw,2.6rem);}
+  .hero-kuva{position:relative;z-index:1;margin:0;}
+  .hero-kuva img{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 44px rgba(0,0,0,.6));}
+  .kuvateksti{color:var(--text-dim);font-size:.8rem;margin:12px 0 0;}
+  .ennen-nyt{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .ennen-nyt > div{background:var(--card);border:1px solid var(--border);padding:28px;}
+  .ennen-nyt > .nyt{border-color:var(--accent-dim);}
+  .ennen-nyt h3{margin:0 0 16px;font-size:1.05rem;}
+  .ennen-nyt .ennen h3{color:var(--text-dim);}
+  .ennen-nyt .nyt h3{color:var(--accent);}
+  .ennen-nyt .feature-list{margin:0;}
+  .ennen-nyt .ennen li{color:var(--text-dim);}
+  .ennen-nyt .ennen .feature-list li::before{filter:grayscale(1);opacity:.6;}
+  .historia{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center;}
+  .historia h2{margin:0 0 14px;text-transform:none;}
+  .historia p{color:var(--text-dim);margin:0 0 16px;}
+  .historia figure{margin:0;}
+  .historia img{width:100%;height:auto;display:block;}
+  .historia .kuvateksti{margin:12px 0 0;}
+  @media (max-width:860px){.hero-paneeli,.historia{grid-template-columns:1fr;gap:32px;} .ennen-nyt{grid-template-columns:1fr;}}
