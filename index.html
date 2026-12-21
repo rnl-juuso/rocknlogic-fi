@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R’nL Panel: käyttöpaneeli ja aulanäyttö | Rock'n Logic Oy</title>
-<meta name="description" content="R’nL Panel on järjestelmäriippumaton kosketuspaneeli rakennusautomaation paikalliseen käyttöön ja aulan näytöksi. Laite, sovellus ja tuki samalta suomalaiselta toimittajalta.">
+<title>Monta järjestelmää. Yksi paneeli. | R’nL Panel</title>
+<meta name="description" content="R’nL Panel on kosketuspaneeli rakennusautomaatioon. Se tuo kiinteistön selainpohjaiset järjestelmät samalle näytölle valmistajasta riippumatta ja toimii myös aulan näyttönä.">
 <link rel="canonical" href="https://rocknlogic.fi/">
 <meta name="theme-color" content="#0a0c0f">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rock'n Logic Oy">
 <meta property="og:locale" content="fi_FI">
-<meta property="og:title" content="R’nL Panel: käyttöpaneeli ja aulanäyttö | Rock'n Logic Oy">
-<meta property="og:description" content="R’nL Panel on järjestelmäriippumaton kosketuspaneeli rakennusautomaation paikalliseen käyttöön ja aulan näytöksi. Laite, sovellus ja tuki samalta suomalaiselta toimittajalta.">
+<meta property="og:title" content="Monta järjestelmää. Yksi paneeli. | R’nL Panel">
+<meta property="og:description" content="R’nL Panel on kosketuspaneeli rakennusautomaatioon. Se tuo kiinteistön selainpohjaiset järjestelmät samalle näytölle valmistajasta riippumatta ja toimii myös aulan näyttönä.">
 <meta property="og:url" content="https://rocknlogic.fi/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="R’nL Panel: käyttöpaneeli ja aulanäyttö | Rock'n Logic Oy">
-<meta name="twitter:description" content="R’nL Panel on järjestelmäriippumaton kosketuspaneeli rakennusautomaation paikalliseen käyttöön ja aulan näytöksi. Laite, sovellus ja tuki samalta suomalaiselta toimittajalta.">
+<meta name="twitter:title" content="Monta järjestelmää. Yksi paneeli. | R’nL Panel">
+<meta name="twitter:description" content="R’nL Panel on kosketuspaneeli rakennusautomaatioon. Se tuo kiinteistön selainpohjaiset järjestelmät samalle näytölle valmistajasta riippumatta ja toimii myös aulan näyttönä.">
 
 <script type="application/ld+json">
 {
@@ -28,7 +28,7 @@
   "telephone": "+358404109997",
   "taxID": "3608997-5",
   "vatID": "FI36089975",
-  "description": "R’nL Panel on järjestelmäriippumaton kosketuspaneeli rakennusautomaation paikalliseen käyttöön ja aulan näytöksi. Laite, sovellus ja tuki samalta suomalaiselta toimittajalta.",
+  "description": "R’nL Panel on kosketuspaneeli rakennusautomaatioon. Se tuo kiinteistön selainpohjaiset järjestelmät samalle näytölle valmistajasta riippumatta ja toimii myös aulan näyttönä.",
   "areaServed": "FI",
   "address": {
     "@type": "PostalAddress",
@@ -42,382 +42,8 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
-<style>
-  :root{
-    --bg:#0a0c0f;
-    --bg-alt:#121519;
-    --card:#161a1f;
-    --text:#e7eaee;
-    --text-dim:#93999f;
-    --accent:#8fb4d9;
-    --accent-dim:#3d5670;
-    --silver-1:#f2f4f6;
-    --silver-2:#aeb6bd;
-    --silver-3:#767e86;
-    --border:#23272d;
-    --maxw:1080px;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    background:
-      radial-gradient(ellipse at 20% -10%, rgba(143,180,217,0.06), transparent 55%),
-      var(--bg);
-    background-attachment:fixed;
-    color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  a{color:var(--accent);}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;position:relative;}
-
-  .metal{
-    background:linear-gradient(180deg, var(--silver-1) 0%, var(--silver-2) 55%, var(--silver-3) 100%);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-  }
-
-  header{
-    position:sticky;top:0;z-index:10;
-    background:rgba(10,12,15,0.88);
-    backdrop-filter:blur(8px);
-    border-bottom:1px solid transparent;
-    transition:border-color .3s ease, box-shadow .3s ease;
-  }
-  header.scrolled{
-    border-bottom-color:var(--border);
-    box-shadow:0 8px 24px rgba(0,0,0,0.35);
-  }
-  header .wrap{
-    display:flex;align-items:center;justify-content:space-between;
-    padding-top:10px;padding-bottom:10px;
-  }
-  .logo{
-    display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;
-  }
-  .logo{transition:opacity .15s ease;}
-  .logo:hover{opacity:0.85;}
-  .logo-mark{
-    font-size:1.6rem;font-weight:900;letter-spacing:0.01em;line-height:1;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  }
-  .tagline{
-    color:var(--text-dim);font-size:0.7rem;font-style:italic;white-space:nowrap;
-    letter-spacing:0.02em;padding-left:10px;margin-left:2px;
-    border-left:1px solid var(--border);
-  }
-  .tagline-break{display:none;}
-  @media (max-width:640px){
-    .logo{flex-direction:column;align-items:flex-start;gap:1px;}
-    .tagline{padding-left:0;margin-left:0;border-left:none;}
-    .tagline-break{display:inline;}
-  }
-  nav a{
-    position:relative;
-    color:var(--text-dim);text-decoration:none;font-size:0.85rem;
-    margin-left:30px;transition:color .15s;
-    padding-bottom:4px;
-    text-transform:uppercase;letter-spacing:0.08em;font-weight:600;
-  }
-  nav a::after{
-    content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
-    background:var(--accent);transition:width .25s ease;
-  }
-  nav a:hover{color:var(--accent);}
-  nav a:hover::after{width:100%;}
-
-  .hero{padding:88px 0 76px;position:relative;overflow:hidden;}
-  .hero-content{position:relative;z-index:1;}
-  .hero-logo-bg{
-    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-    height:520px;width:auto;
-    opacity:0.06;filter:grayscale(0.35);
-    pointer-events:none;z-index:0;
-  }
-  @media (max-width:860px){
-    .hero-logo-bg{height:320px;opacity:0.05;}
-  }
-  .eyebrow{
-    color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;
-    font-size:0.78rem;font-weight:700;margin:0 0 18px;
-    opacity:0;transform:translateY(14px);
-    animation:fadeUp .7s ease forwards;
-  }
-  h1{
-    font-size:clamp(2rem,4.5vw,3.1rem);
-    line-height:1.14;margin:0 0 22px;font-weight:800;letter-spacing:-0.005em;
-    opacity:0;transform:translateY(14px);
-    animation:fadeUp .7s ease forwards;animation-delay:.1s;
-  }
-  .lede{
-    font-size:1.1rem;color:var(--text-dim);max-width:620px;margin:0 0 34px;
-    opacity:0;transform:translateY(14px);
-    animation:fadeUp .7s ease forwards;animation-delay:.2s;
-  }
-  .hero .btn, .hero .btn-outline{
-    opacity:0;transform:translateY(14px);
-    animation:fadeUp .7s ease forwards;animation-delay:.3s;
-  }
-  .hero-secondary{margin-left:14px;}
-  @media (max-width:520px){
-    .hero-secondary{margin-left:0;margin-top:12px;}
-  }
-  @keyframes fadeUp{to{opacity:1;transform:translateY(0);}}
-  .btn{
-    display:inline-block;background:var(--accent);color:#0a141d;
-    padding:13px 28px;border-radius:4px;text-decoration:none;
-    font-weight:700;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;
-    transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
-  }
-  .btn:hover{background:#a9c7e6;transform:translateY(-2px);box-shadow:0 10px 24px rgba(143,180,217,0.2);}
-
-  section{padding:68px 0;border-top:1px solid var(--border);}
-  h2{
-    font-size:1.6rem;margin:0 0 8px;font-weight:800;letter-spacing:0.01em;
-    text-transform:uppercase;
-  }
-  .section-intro{color:var(--text-dim);margin:0 0 40px;max-width:600px;}
-
-  .grid{
-    display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-    gap:1px;background:var(--border);border:1px solid var(--border);
-  }
-  .card{
-    background:var(--card);
-    padding:28px 24px;
-    transition:background .25s ease;
-    position:relative;
-  }
-  .card:hover{background:#191d23;}
-  .card h3{margin:0 0 10px;font-size:1rem;font-weight:700;color:var(--text);}
-  .card p{margin:0;color:var(--text-dim);font-size:0.92rem;}
-  .card-wide{grid-column:1/-1;display:flex;align-items:center;gap:20px;}
-  .card-wide .icon{margin-bottom:0;flex:none;}
-  .card-wide h3{margin:0 0 6px;}
-  @media (max-width:560px){
-    .card-wide{flex-direction:column;align-items:flex-start;}
-  }
-  .card .icon{
-    width:34px;height:34px;margin-bottom:16px;
-    color:var(--accent);
-  }
-  .card .icon svg{width:100%;height:100%;}
-  .step-num{color:var(--accent);font-weight:800;font-size:0.85rem;letter-spacing:0.06em;margin-bottom:14px;}
-
-  .reveal{
-    opacity:0;transform:translateY(28px);
-    transition:opacity .6s ease, transform .6s ease;
-  }
-  .reveal.visible{opacity:1;transform:translateY(0);}
-
-  .product{
-    display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:center;
-    background:var(--card);border:1px solid var(--border);
-    padding:40px;
-  }
-  .badge{
-    display:inline-block;background:rgba(143,180,217,0.1);color:var(--accent);
-    border:1px solid var(--accent-dim);
-    padding:5px 14px;font-size:0.72rem;font-weight:700;letter-spacing:0.08em;
-    text-transform:uppercase;margin-bottom:16px;
-  }
-  .product h2{font-size:1.4rem;margin:0 0 12px;font-weight:800;letter-spacing:0.005em;text-transform:none;}
-  .product p{color:var(--text-dim);margin:0 0 20px;max-width:480px;}
-  .feature-list{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px;}
-  .feature-list li{
-    display:flex;align-items:center;gap:10px;color:var(--text);font-size:0.92rem;
-  }
-  .feature-list li::before{
-    content:"";width:5px;height:5px;background:var(--accent);flex:none;
-    transform:rotate(45deg);
-  }
-  .btn-outline{
-    display:inline-block;background:transparent;color:var(--accent);
-    border:1px solid var(--accent-dim);padding:12px 26px;
-    text-decoration:none;font-weight:700;font-size:0.85rem;
-    text-transform:uppercase;letter-spacing:0.06em;
-    transition:background .2s ease, transform .2s ease, border-color .2s ease;
-  }
-  .btn-outline:hover{background:rgba(143,180,217,0.08);transform:translateY(-2px);border-color:var(--accent);}
-  .product-visual{
-    aspect-ratio:4/3;
-    background:var(--bg-alt);
-    border:1px solid var(--border);
-    display:flex;align-items:center;justify-content:center;
-    position:relative;overflow:hidden;
-  }
-  .product-visual::before{
-    content:"";position:absolute;inset:0;
-    background-image:
-      linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
-    background-size:22px 22px;
-  }
-  .product-visual span{
-    position:relative;color:var(--text-dim);font-size:0.78rem;letter-spacing:0.1em;
-    text-transform:uppercase;border:1px solid var(--border);padding:6px 12px;background:var(--bg);
-  }
-
-  .inline-cta{
-    display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;
-    background:var(--card);border:1px solid var(--accent-dim);
-    padding:28px 32px;margin-top:32px;
-  }
-  .inline-cta h3{margin:0 0 6px;font-size:1.05rem;font-weight:800;letter-spacing:0.005em;}
-  .inline-cta p{margin:0;color:var(--text-dim);font-size:0.92rem;}
-  .inline-cta .btn{flex:none;}
-  @media (max-width:560px){
-    .inline-cta{flex-direction:column;align-items:flex-start;}
-  }
-
-  .about{display:grid;grid-template-columns:1fr;gap:16px;}
-  .about p{color:var(--text-dim);margin:0 0 14px;max-width:680px;}
-  .tag-heading{color:var(--text-dim);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;margin:20px 0 10px;}
-  .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:0;}
-  .std-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;}
- .std{display:inline-block;border:1px solid var(--border);background:var(--bg-alt);color:var(--text);font-size:0.74rem;font-weight:700;letter-spacing:0.04em;padding:5px 10px;white-space:nowrap;}
- .std b{color:var(--accent);font-weight:700;margin-right:4px;}
- .std-link{display:inline-block;font-size:0.88rem;margin:0 0 24px;}
- @media (max-width:520px){.product .btn-outline{display:block;text-align:center;margin:0 0 10px;}}
- .tag{
-    background:var(--bg-alt);border:1px solid var(--border);color:var(--text-dim);
-    padding:6px 14px;font-size:0.82rem;letter-spacing:0.02em;
-  }
-
-  .contact-card{
-    background:var(--card);border:1px solid var(--border);
-    padding:36px 32px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center;
-  }
-  .contact-item .label{color:var(--text-dim);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:6px;}
-  .contact-item .value{font-size:1.1rem;font-weight:700;}
-  .contact-item a{color:var(--text);text-decoration:none;}
-  .contact-item a:hover{color:var(--accent);}
-
-  .contact-form{
-    background:var(--card);border:1px solid var(--border);
-    padding:32px;margin-top:24px;display:grid;gap:18px;
-  }
-  .hp-field{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
-  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-  @media (max-width:560px){.form-row{grid-template-columns:1fr;}}
-  .form-field{display:flex;flex-direction:column;gap:8px;}
-  .form-field label{
-    color:var(--text-dim);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;
-  }
-  .form-field input, .form-field select, .form-field textarea{
-    background:var(--bg-alt);border:1px solid var(--border);color:var(--text);
-    padding:11px 14px;font-size:0.92rem;font-family:inherit;border-radius:2px;
-  }
-  .form-field input:focus, .form-field select:focus, .form-field textarea:focus{
-    outline:none;border-color:var(--accent);
-  }
-  .form-field textarea{resize:vertical;}
-  .contact-form .btn{border:none;cursor:pointer;justify-self:start;}
-  .form-status{margin:0;font-size:0.88rem;min-height:1.2em;}
-  .form-status.ok{color:#8fd9a8;}
-  .form-status.err{color:#d98f8f;}
-  .form-privacy{margin:0;color:var(--text-dim);font-size:0.78rem;}
-
-  footer{
-    border-top:1px solid var(--border);padding:28px 0;color:var(--text-dim);font-size:0.82rem;
-  }
-  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
-  .footer-mark{font-size:1rem;opacity:0.75;}
-
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none !important;transition:none !important;}
-    .reveal{opacity:1;transform:none;}
-    .eyebrow,h1,.lede,.hero .btn,.hero .btn-outline{opacity:1;transform:none;}
-  }
-
-  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
-    outline:2px solid var(--accent);outline-offset:3px;
-  }
-
-  .skip-link{
-    position:absolute;left:12px;top:-60px;z-index:100;
-    background:var(--accent);color:#0a141d;
-    padding:10px 18px;font-weight:700;font-size:0.85rem;
-    text-decoration:none;transition:top .2s ease;
-    border-radius:4px;
-  }
-  .skip-link:focus{top:12px;}
-
-  @media (max-width:720px){
-    .product{grid-template-columns:1fr;padding:28px;}
-  }
-  @media (max-width:560px){
-    nav a{margin-left:14px;font-size:0.72rem;}
-    .contact-card{flex-direction:column;align-items:flex-start;}
-    section{padding:52px 0;}
-    .hero{padding:60px 0 48px;}
-  }
-
-  /* Brändiuudistus 2026-11-15: R'nL-merkki ja johdinkuvio */
-  .logo-merkki{height:42px;width:auto;display:block;}
-  .logo-tunnus{height:44px;width:auto;display:block;}
-  @media (max-width:640px){.logo-tunnus{height:36px;}
-    header .wrap{flex-wrap:wrap;row-gap:8px;}
-    header nav{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;}
-    header nav a{margin-left:0;}}
-  .footer-merkki{height:30px;opacity:.85;}
-  .hero-kuvio{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;
-    pointer-events:none;z-index:0;}
-  .hero-kuvio-kevyt{opacity:.5;}
-  .hero-content{max-width:640px;}
-  @media (max-width:860px){.hero-kuvio{opacity:.22;} .hero-kuvio:not(.hero-kuvio-kevyt){display:none;}}
-
-  /* Brändielementit selaillessa (2026-11-15): logon muotokieli, johtimet ja solmut */
-  section:not(.hero){border-top:none;background:url(/rnl-erotin.svg) top center/1600px 24px no-repeat;}
-  section:not(.hero) > .wrap > h2{position:relative;padding-left:46px;}
-  section:not(.hero) > .wrap > h2::before{content:"";position:absolute;left:0;top:50%;width:31px;height:2px;
-    background:linear-gradient(90deg,transparent,var(--accent));}
-  section:not(.hero) > .wrap > h2::after{content:"";position:absolute;left:29px;top:50%;width:9px;height:9px;
-    margin-top:-3.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px rgba(143,180,217,.55);}
-  .card::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--accent);
-    transition:width .35s ease;}
-  .card::after{content:"";position:absolute;left:52px;top:-3px;width:8px;height:8px;border-radius:50%;
-    background:var(--accent);box-shadow:0 0 12px rgba(143,180,217,.7);opacity:0;transition:opacity .2s ease .25s;}
-  .card:hover::before{width:56px;}
-  .card:hover::after{opacity:1;}
-  .feature-list li::before{width:15px;height:8px;transform:none;
-    background:radial-gradient(circle at 11px 50%,var(--accent) 0 3px,transparent 3.6px),
-      linear-gradient(var(--accent-dim),var(--accent-dim)) left center/9px 1.5px no-repeat;}
-  @media (prefers-reduced-motion:reduce){.card::before,.card::after{transition:none;}}
-
-  /* Brändifontti Chakra Petch (OFL, 2026-11-18): otsikot, valikko, painikkeet ja tunnisteet. Leipäteksti järjestelmäfontilla. */
-  @font-face{font-family:"Chakra Petch";src:url(/fontit/ChakraPetch-Regular.woff) format("woff");font-weight:400;font-display:swap;}
-  @font-face{font-family:"Chakra Petch";src:url(/fontit/ChakraPetch-SemiBold.woff) format("woff");font-weight:600;font-display:swap;}
-  @font-face{font-family:"Chakra Petch";src:url(/fontit/ChakraPetch-Bold.woff) format("woff");font-weight:700 900;font-display:swap;}
-  h1,h2,h3,.eyebrow,nav a,.btn,.btn-outline,.badge,.step-num,.contact-item .label,.contact-item .value,.crumbs,
-  .valinta strong,.nro{font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
-  h1,h2{letter-spacing:0;}
-
-  /* Paneeli yläosassa, ennen ja nyt, suuri kuva (22.12.2026) */
-  .hero-paneeli{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;}
-  .hero-paneeli h1{font-size:clamp(1.9rem,3.6vw,2.6rem);}
-  .hero-kuva{position:relative;z-index:1;margin:0;}
-  .hero-kuva img{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 44px rgba(0,0,0,.6));}
-  .kuvateksti{color:var(--text-dim);font-size:.8rem;margin:12px 0 0;}
-  .ennen-nyt{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-  .ennen-nyt > div{background:var(--card);border:1px solid var(--border);padding:28px;}
-  .ennen-nyt > .nyt{border-color:var(--accent-dim);}
-  .ennen-nyt h3{margin:0 0 16px;font-size:1.05rem;}
-  .ennen-nyt .ennen h3{color:var(--text-dim);}
-  .ennen-nyt .nyt h3{color:var(--accent);}
-  .ennen-nyt .feature-list{margin:0;}
-  .ennen-nyt .ennen li{color:var(--text-dim);}
-  .ennen-nyt .ennen .feature-list li::before{filter:grayscale(1);opacity:.6;}
-  .historia{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center;}
-  .historia h2{margin:0 0 14px;text-transform:none;}
-  .historia p{color:var(--text-dim);margin:0 0 16px;}
-  .historia figure{margin:0;}
-  .historia img{width:100%;height:auto;display:block;}
-  .historia .kuvateksti{margin:12px 0 0;}
-  @media (max-width:860px){.hero-paneeli,.historia{grid-template-columns:1fr;gap:32px;} .ennen-nyt{grid-template-columns:1fr;}}
-</style>
+<link rel="stylesheet" href="/rnl.css?v=2">
+<link rel="stylesheet" href="/rnl-panel.css?v=1">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="42bd64be-528b-48d9-8e58-5ce0d96f5cec"></script>
 <script>
 (function () {
@@ -446,153 +72,138 @@
   }, { passive: true });
 })();
 </script>
-<style>.tulossa{margin:6px 0 26px;padding:16px 18px;border:1px solid var(--border,#23272d);background:var(--card,#161a1f);}.tulossa h3{margin:8px 0 6px;font-size:1rem;}.tulossa p{margin:0;color:var(--text-dim,#93999f);font-size:.93rem;}.cp-kuva{width:100%;height:auto;display:block;}</style>
 </head>
-<body>
+<body class="sivu">
 
 <a class="skip-link" href="#main-content">Siirry sisältöön</a>
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#">
+    <a class="logo" href="/">
       <img class="logo-tunnus" src="/rnl-tunnus.svg" alt="Rock'n Logic. Less magic. More logic." width="190" height="44">
     </a>
     <nav aria-label="Päävalikko">
-      <a href="/panel/" class="nav-cp">R’nL Panel</a>
+      <a href="/panel/" class="nav-cp">Tekniset tiedot</a>
       <a href="/panel/kumppanit/">Kumppaneille</a>
-      <a href="#meista" class="nav-meista">Meistä</a>
-      <a href="#yhteystiedot">Yhteystiedot</a>
+      <a href="#yhteystiedot" class="nav-nappi" data-aihe="tarjous" data-umami-event="pyyda-tarjous" data-umami-event-sijainti="valikko">Pyydä tarjous</a>
     </nav>
   </div>
 </header>
 
 <main id="main-content">
 <section class="hero">
-    <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
-  <div class="wrap hero-paneeli">
-    <div class="hero-content">
-      <p class="eyebrow">R’nL Panel</p>
-      <h1>Kohteen järjestelmät yhdestä paneelista</h1>
-      <p class="lede">Huoltaja avaa kohteen automaatiojärjestelmät suoraan alakeskuksen ovesta, ilman kannettavaa ja osoitteiden etsimistä. Sama paneeli toimii myös aulan näyttönä.</p>
-      <a class="btn" href="#yhteystiedot" data-aihe="tarjous" data-umami-event="pyyda-tarjous" data-umami-event-sijainti="hero">Pyydä tarjous</a>
-      <a class="btn-outline hero-secondary" href="#yhteystiedot" data-aihe="laina" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="hero">Lainaa paneeli kokeiluun</a>
-    </div>
-    <figure class="hero-kuva"><img src="/rnl-panel.png?v=31" alt="R’nL Panel -kosketuspaneeli, näytöllä kohteen järjestelmät" width="1000" height="675"></figure>
-  </div>
-</section>
-
-<section id="miksi">
   <div class="wrap">
-    <h2 class="reveal">Miksi paneeli</h2>
-    <p class="section-intro reveal">Kohteessa on usein monta järjestelmää eri valmistajilta.</p>
-    <div class="ennen-nyt">
-      <div class="ennen reveal"><h3>Ilman paneelia</h3><ul class="feature-list"><li>Kannettava mukaan jokaiselle käynnille</li><li>Jokaisella järjestelmällä on oma osoitteensa muistettavana</li><li>Valmistajan oma paneeli näyttää yleensä vain saman valmistajan järjestelmät</li></ul></div>
-      <div class="nyt reveal"><h3>R’nL Panelin kanssa</h3><ul class="feature-list"><li>Paneeli on valmiina alakeskuksen ovessa</li><li>Järjestelmät aukeavat nimellä, yhdellä painalluksella</li><li>Eri valmistajien selainpohjaiset järjestelmät samassa paneelissa</li></ul></div>
+    <h1><span class="monta">Monta järjestelmää.</span> <span class="yksi">Yksi paneeli.</span></h1>
+    <p class="lede">R’nL Panel tuo kiinteistön selainpohjaiset automaatiojärjestelmät samalle kosketusnäytölle, valmistajasta riippumatta.</p>
+    <div class="lava" id="lava">
+      <svg viewBox="0 0 1240 470" aria-hidden="true"><g class="kimppu" data-k="ilmanvaihto"><path class="j" d="M203 114H246L287 155H276"/><path class="p a" d="M203 114H246L287 155H276"/><circle class="s" cx="207" cy="114" r="3.6"/><path class="j" d="M203 127H235L276 168H276"/><path class="p b" d="M203 127H235L276 168H276"/><circle class="s" cx="207" cy="127" r="3.6"/><path class="j" d="M203 140H223L264 181H276"/><path class="p c" d="M203 140H223L264 181H276"/><circle class="s" cx="207" cy="140" r="3.6"/></g><g class="kimppu" data-k="lammonjako"><path class="j" d="M203 321H246L287 280H276"/><path class="p a" d="M203 321H246L287 280H276"/><circle class="s" cx="207" cy="321" r="3.6"/><path class="j" d="M203 334H235L276 293H276"/><path class="p b" d="M203 334H235L276 293H276"/><circle class="s" cx="207" cy="334" r="3.6"/><path class="j" d="M203 347H223L264 306H276"/><path class="p c" d="M203 347H223L264 306H276"/><circle class="s" cx="207" cy="347" r="3.6"/></g><g class="kimppu" data-k="jaahdytys"><path class="j" d="M1037 114H994L953 155H964"/><path class="p a" d="M1037 114H994L953 155H964"/><circle class="s" cx="1033" cy="114" r="3.6"/><path class="j" d="M1037 127H1005L964 168H964"/><path class="p b" d="M1037 127H1005L964 168H964"/><circle class="s" cx="1033" cy="127" r="3.6"/><path class="j" d="M1037 140H1017L976 181H964"/><path class="p c" d="M1037 140H1017L976 181H964"/><circle class="s" cx="1033" cy="140" r="3.6"/></g><g class="kimppu" data-k="olosuhteet"><path class="j" d="M1037 321H994L953 280H964"/><path class="p a" d="M1037 321H994L953 280H964"/><circle class="s" cx="1033" cy="321" r="3.6"/><path class="j" d="M1037 334H1005L964 293H964"/><path class="p b" d="M1037 334H1005L964 293H964"/><circle class="s" cx="1033" cy="334" r="3.6"/><path class="j" d="M1037 347H1017L976 306H964"/><path class="p c" d="M1037 347H1017L976 306H964"/><circle class="s" cx="1033" cy="347" r="3.6"/></g></svg>
+      <button type="button" class="jarj v y" data-avaa="ilmanvaihto" aria-pressed="false"><b>Ilmanvaihto</b><span>Tuloilma 19,0 °C</span></button>
+      <button type="button" class="jarj v a" data-avaa="lammonjako" aria-pressed="false"><b>Lämmönjako</b><span>Menovesi 50,7 °C</span></button>
+      <button type="button" class="jarj o y" data-avaa="jaahdytys" aria-pressed="false"><b>Jäähdytys</b><span>Menovesi 13,9 °C</span></button>
+      <button type="button" class="jarj o a" data-avaa="olosuhteet" aria-pressed="false"><b>Olosuhteet</b><span>Lämpötila ja ilmanlaatu</span></button>
+      <div class="paneeli">
+        <img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156">
+        <div class="ruutu">
+          <div class="nakyma alku paalla" data-n="alku">
+            <img class="tunnus" style="position:absolute;inset:auto;left:3.6cqw;top:3.4cqw;width:18cqw;height:auto" src="/rnl-tunnus.svg" alt="" width="190" height="44">
+            <div class="oikea"><b id="kello">08.45</b>Esimerkkikohde</div>
+            <div class="kotelo"><p>AVAA JÄRJESTELMÄ</p><div class="laatat"><button type="button" data-avaa="ilmanvaihto">Ilmanvaihto<i>Avaa</i></button><button type="button" data-avaa="lammonjako">Lämmönjako<i>Avaa</i></button><button type="button" data-avaa="jaahdytys">Jäähdytys<i>Avaa</i></button><button type="button" data-avaa="olosuhteet">Olosuhteet<i>Avaa</i></button></div></div>
+          </div>
+          <div class="nakyma" data-n="ilmanvaihto"><img data-src="/kuvat/ruutu-ilmanvaihto.webp" alt="Ilmanvaihtokoneen prosessikuva paneelissa" width="1440" height="810"><button type="button" class="kosketus" data-avaa="alku" aria-label="Aloitussivu" style="left:89.6%;top:1.2%;width:9%;height:4.9%"></button><button type="button" class="kosketus mittaus" data-avaa="historia" aria-label="Avaa tuloilman lämpötilan historia" style="left:53.3%;top:60.8%;width:8%;height:4.9%"></button></div>
+          <div class="nakyma" data-n="lammonjako"><img data-src="/kuvat/ruutu-lammonjako.webp" alt="Lämmönjaon prosessikuva paneelissa" width="1440" height="810"><button type="button" class="kosketus" data-avaa="alku" aria-label="Aloitussivu" style="left:89.6%;top:1.2%;width:9%;height:4.9%"></button></div>
+          <div class="nakyma" data-n="jaahdytys"><img data-src="/kuvat/ruutu-jaahdytys.webp" alt="Jäähdytyksen prosessikuva paneelissa" width="1440" height="810"><button type="button" class="kosketus" data-avaa="alku" aria-label="Aloitussivu" style="left:89.6%;top:1.2%;width:9%;height:4.9%"></button></div>
+          <div class="nakyma" data-n="olosuhteet"><img data-src="/kuvat/ruutu-olosuhteet.webp" alt="Tilojen lämpötilat ja ilmanlaatu kerroksittain" width="1440" height="810"></div>
+          <div class="nakyma" data-n="historia"><img data-src="/kuvat/ruutu-historia.webp" alt="Prosessikuva ja tuloilman lämpötilan historia rinnakkain" width="1440" height="810"><button type="button" class="kosketus" data-avaa="alku" aria-label="Aloitussivu" style="left:50.2%;top:1.2%;width:7.2%;height:4.9%"></button><button type="button" class="kosketus" data-avaa="ilmanvaihto" aria-label="Sulje historia" style="left:93.4%;top:1.2%;width:5.8%;height:3.4%"></button></div>
+        </div>
+      </div>
     </div>
+    <div class="kertoo"><p id="kertoo" aria-live="polite"><b>Kokeile paneelia.</b> Valitse järjestelmä, niin se aukeaa näytölle.</p><button type="button" class="palaa" id="palaa" data-avaa="alku" hidden>Takaisin aloitussivulle</button></div>
+    <p class="esim">Näkymissä on esimerkkikohteen tietoja.</p>
   </div>
 </section>
 
-<section id="historia">
-  <div class="wrap historia">
+<section class="auto">
+  <div class="wrap kaksi">
+    <h2>Kannettava voi jäädä autoon.</h2>
     <div>
-      <h2>Prosessi ja historia yhtä aikaa</h2>
-      <p>Kun järjestelmä avaa historian omaan ikkunaan, se aukeaa prosessikuvan rinnalle. Vian syytä voi etsiä käyrältä ja seurata samalla, mitä laitteet tekevät.</p>
-      <ul class="feature-list"><li>Jakoa voi säätää, tai historian voi avata koko ruutuun</li><li>Käyrää voi zoomata sormilla tai painikkeilla</li><li>Aloitussivulle pääsee aina yhdellä painalluksella</li></ul>
+      <p class="teksti">Ilmanvaihto on yhden valmistajan järjestelmässä, lämmönjako toisen ja valvomo kolmannen. Jokaisella on oma osoitteensa, ja oikea pitäisi muistaa juuri silloin, kun jokin on vialla.</p>
+      <p class="teksti">R’nL Panelissa järjestelmät ovat samalla näytöllä omilla nimillään. Yksi kosketus riittää.</p>
     </div>
-    <figure><img src="/rnl-panel-historia.webp" alt="R’nL Panel: ilmanvaihtokoneen prosessikuva ja tuloilman lämpötilan historia rinnakkain" width="1400" height="935" loading="lazy"><figcaption class="kuvateksti">Havainnekuva, esimerkkidata.</figcaption></figure>
   </div>
 </section>
 
-<section id="kayttokohteet">
+<section class="kestaa">
   <div class="wrap">
-    <h2 class="reveal">Mihin paneeli sopii</h2>
-    <p class="section-intro reveal">Sama laite toimii käyttöpaneelina ja aulanäyttönä.</p>
-    <div class="grid">
-      <div class="card reveal">
-        <h3>Alakeskuksen ovi</h3>
-        <p>Siisti upotus sapluunan avulla. Säädöt ja mittaukset ovat siellä, missä laitteetkin.</p>
-      </div>
-      <div class="card reveal" style="transition-delay:.08s">
-        <h3>Tekniset tilat</h3>
-        <p>Etupaneeli on IP65, ja laite on suunniteltu jatkuvaan käyttöön 24/7.</p>
-      </div>
-      <div class="card reveal" style="transition-delay:.16s">
-        <h3>Aulat ja valvomot</h3>
-        <p>Valitut näkymät vaihtuvat itsestään, ja näyttö pimenee aikataulun mukaan.</p>
-      </div>
-      <div class="card reveal" style="transition-delay:.24s">
-        <h3>Saneerauskohteet</h3>
-        <p>Paneeli ei ole sidottu yhteen valmistajaan. Samassa paneelissa voi olla monta järjestelmää.</p>
-      </div>
+    <h2>Tehty pysymään paikallaan.</h2>
+    <ul class="lupaukset">
+      <li><h3>Järjestelmä vaihtuu, paneeli jää</h3><p>Paneelia ei ole sidottu yhteenkään automaatiovalmistajaan. Kun uutta järjestelmää käytetään selaimella, se lisätään paneeliin vanhan tilalle.</p></li>
+      <li><h3>Virta katkeaa, paneeli palaa</h3><p>Sähkökatkon jälkeen paneeli käynnistyy suoraan aloitussivulle. Jos sivu jumittuu, paneeli lataa sen itse uudelleen.</p></li>
+      <li><h3>Paneeli pysyy paneelina</h3><p>Näytöltä pääsee vain siihen lisättyihin järjestelmiin, ei muualle. Internetiä paneeli ei tarvitse, ja etähuoltoon pyydetään aina kiinteistön lupa.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="aula">
+  <div class="wrap kaksi">
+    <div class="paneeli">
+      <img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156">
+      <div class="ruutu"><video autoplay muted loop playsinline preload="none" poster="/rnl-panel-aulanaytto-video.jpg" aria-label="Aulanäyttö vaihtaa näkymiä: tiedotteet, energia ja olosuhteet"><source src="/rnl-panel-aulanaytto.mp4?v=2" type="video/mp4"></video></div>
     </div>
-    <div class="inline-cta reveal">
+    <div>
+      <h2>Aulassa se kertoo, miten talo voi.</h2>
+      <p class="teksti">Sama paneeli toimii myös aulan näyttönä. Tiedotteet, olosuhteet ja energialukemat vaihtuvat näytöllä itsestään, ja yöksi näytön voi ajastaa pimeäksi.</p>
+      <p class="teksti">Paneeli kirjautuu järjestelmään itse. Ohikulkija voi katsoa, mutta ei muuttaa mitään.</p>
+    </div>
+  </div>
+</section>
+
+<section class="asennus">
+  <div class="wrap">
+    <div class="kaksi">
       <div>
-        <h3>Haluatko kokeilla paneelia omassa kohteessasi?</h3>
-        <p>Lainaamme esittelypaneelin sovituksi ajaksi. Kerro, mikä automaatiojärjestelmä kohteessa on.</p>
+        <h2>Aukko kerralla kohdalleen.</h2>
+        <p class="teksti">Mukana tulee 1:1-sapluuna, jonka mukaan aukko tehdään keskuksen oveen tai seinään. Kehys peittää aukon reunat.</p>
+        <p class="teksti">Kiinnikkeet ja verkkolaite kuuluvat toimitukseen, ja paneelin sovellus on valmiiksi asennettu.</p>
       </div>
-      <a class="btn" href="#yhteystiedot" data-aihe="laina" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="kayttokohteet-cta">Lainaa paneeli →</a>
+      <svg class="piirros" viewBox="0 0 690 420" role="img" aria-label="Mittapiirros: kehys 420 × 269 mm, asennusaukko 404 × 253 mm, syvyys kehyksen takana 47 mm">
+        <path class="v1" d="M70 60H490V329H70Z"/><path class="v3" d="M107.5 97.5H452.5V291.5H107.5Z"/>
+        <path class="v2" d="M78 68H482V321H78Z"/>
+        <path class="v3" d="M70 50V18M490 50V18M70 26H490M60 60H28M60 329H28M36 60V329"/><path class="v3" d="M78 339V384M482 339V384M78 376H482"/>
+        <path class="v1" d="M600 60H603V329H600Z"/><path class="v1" d="M603 70H622V319H603Z"/><path class="v1" d="M622 125H650V264H622Z"/>
+        <path class="v3" d="M603 339V384M650 274V384M603 376H650"/>
+        <circle cx="70" cy="26" r="3" fill="#8fb4d9"/><circle cx="490" cy="26" r="3" fill="#8fb4d9"/><circle cx="36" cy="60" r="3" fill="#8fb4d9"/><circle cx="36" cy="329" r="3" fill="#8fb4d9"/><circle cx="78" cy="376" r="3" fill="#8fb4d9"/><circle cx="482" cy="376" r="3" fill="#8fb4d9"/><circle cx="603" cy="376" r="3" fill="#8fb4d9"/><circle cx="650" cy="376" r="3" fill="#8fb4d9"/>
+        <text x="280" y="16" text-anchor="middle">420</text><text x="24" y="194" text-anchor="middle" transform="rotate(-90 24 194)">269</text>
+        <text x="280" y="403" text-anchor="middle">Aukko 404 × 253</text><text x="626" y="403" text-anchor="middle">47</text>
+        <text class="h" x="280" y="200" text-anchor="middle">15,6"</text><text class="h" x="626" y="44" text-anchor="middle">Sivulta</text>
+      </svg>
     </div>
+    <dl class="tiedot">
+      <div><dt>Näyttö</dt><dd>15,6" Full HD, kosketus</dd></div>
+      <div><dt>Virransyöttö</dt><dd>PoE++, 24 VDC tai 230 VAC</dd></div>
+      <div><dt>Etupaneeli</dt><dd>IP65</dd></div>
+      <div><dt>Käyttö</dt><dd>Jatkuva, 24/7</dd></div>
+      <div><dt>Sähköturvallisuus</dt><dd>EN IEC 62368-1</dd></div>
+      <div><dt>Kyberturvallisuus</dt><dd>EN 18031-1 ja -2</dd></div>
+      <div><dt>Tietoturvapäivitykset</dt><dd>Vähintään 5 vuotta</dd></div>
+      <div><dt>Takuu</dt><dd>12 kuukautta</dd></div>
+    </dl>
+    <div class="napit"><a class="btn-outline" href="/panel/" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="asennus">Kaikki tekniset tiedot</a><a class="btn-outline" href="/rnl-panel-esite.pdf?v=35" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="asennus">Esite (PDF)</a></div>
   </div>
 </section>
 
-<section id="panel">
-  <div class="wrap">
-    <h2 class="reveal">Valmis asennukseen</h2>
-    <p class="section-intro reveal">Paketissa ovat paneeli, uppoasennuskiinnikkeet, verkkolaite ja 1:1-asennussapluuna. Sovellus on asennettuna.</p>
-    <div class="grid">
-      <div class="card reveal">
-        <h3>Kolme tapaa syöttää virta</h3>
-        <p>PoE++, 24 VDC tai 230 VAC mukana tulevalla verkkolaitteella.</p>
-      </div>
-      <div class="card reveal" style="transition-delay:.08s">
-        <h3>Lukittu käyttö</h3>
-        <p>Vain määritetyt järjestelmät aukeavat. Paneeli ei tarvitse internetiä.</p>
-      </div>
-      <div class="card reveal" style="transition-delay:.16s">
-        <h3>Takuu ja päivitykset</h3>
-        <p>Takuu 12 kuukautta. Tietoturvapäivityksiä vähintään viisi vuotta toimituksesta.</p>
-      </div>
-      <div class="card reveal" style="transition-delay:.24s">
-        <h3>Asiakirjat luovutukseen</h3>
-        <p>CE-merkintä, standardit ja ohjeet löytyvät yhdestä osoitteesta.</p>
+<section class="yhteys" id="yhteystiedot">
+  <div class="wrap kaksi">
+    <div>
+      <h2>Kokeile ennen kuin ostat.</h2>
+      <p class="teksti">Lainaamme paneelin kohteeseesi. Näet omilla järjestelmilläsi, miten se toimii, ennen kuin päätät mitään.</p>
+      <p class="teksti">Kerro viestissä, mitä automaatiojärjestelmiä kohteessa on.</p>
+      <p class="teksti"><a class="linkki" href="mailto:myynti@rocknlogic.fi" data-umami-event="yhteydenotto" data-umami-event-tyyppi="sahkoposti">myynti@rocknlogic.fi</a></p>
+      <div class="tekija" id="meista">
+        <p>Rock’n Logic on suomalainen yhden asiantuntijan yritys. Paneelin takana on yli 15 vuotta työtä rakennusautomaation ja ohjelmistojen parissa.</p>
+        <p>Viestiisi vastaa sama ihminen, joka on tehnyt paneelin sovelluksen.</p>
       </div>
     </div>
-    <p style="margin:28px 0 0"><a class="btn-outline" href="/panel/" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="valmis-osio">Tekniset tiedot</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=35" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="valmis-osio">Esite (PDF)</a></p>
-  </div>
-</section>
-
-<section id="meista">
-  <div class="wrap about">
-    <h2 class="reveal">Meistä</h2>
-    <p class="reveal">
-      Rock'n Logic Oy on suomalainen, yhden asiantuntijan yritys, joka kehittää ja toimittaa
-      R’nL Panelin. Taustalla on yli 15 vuoden käytännön kokemus rakennusautomaatiosta
-      ja ohjelmistokehityksestä.
-    </p>
-    <p class="reveal"><strong>Sama henkilö vastaa laitteesta, sovelluksesta ja tuesta</strong>.</p>
-  </div>
-</section>
-
-<section id="yhteystiedot">
-  <div class="wrap">
-    <h2 class="reveal">Yhteystiedot</h2>
-    <p class="section-intro reveal">Kysy paneelista, pyydä tarjous tai sovi esittely.</p>
-    <div class="contact-card reveal">
-      <div class="contact-item">
-        <div class="label">Puhelin</div>
-        <div class="value"><a href="tel:+358404109997" data-umami-event="yhteydenotto" data-umami-event-tyyppi="puhelin">040 410 9997</a></div>
-      </div>
-      <div class="contact-item">
-        <div class="label">Sähköposti</div>
-        <div class="value"><a href="mailto:myynti@rocknlogic.fi" data-umami-event="yhteydenotto" data-umami-event-tyyppi="sahkoposti">myynti@rocknlogic.fi</a></div>
-      </div>
-      <div class="contact-item">
-        <div class="label">Y-tunnus</div>
-        <div class="value">3608997-5</div>
-      </div>
-    </div>
-
-    <form id="contact-form" class="contact-form reveal" action="https://formspree.io/f/xjykgkld" method="POST">
+    <form id="contact-form" class="contact-form" action="https://formspree.io/f/xjykgkld" method="POST">
       <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
       <div class="form-row">
         <div class="form-field">
@@ -605,8 +216,8 @@
         </div>
       </div>
       <div class="form-field">
-        <label for="cf-topic">Mihin asia liittyy</label>
-        <input type="text" id="cf-topic" name="topic" placeholder="Esim. tarjouspyyntö, esittely tai lainapaneeli">
+        <label for="cf-topic">Aihe</label>
+        <input type="text" id="cf-topic" name="topic" placeholder="Tarjous, lainapaneeli tai kysymys">
       </div>
       <div class="form-field">
         <label for="cf-message">Viesti</label>
@@ -629,24 +240,38 @@
 
 <script>
   var header = document.querySelector('header');
-  window.addEventListener('scroll', function(){
-    header.classList.toggle('scrolled', window.scrollY > 8);
-  }, { passive: true });
+  window.addEventListener('scroll', function(){ header.classList.toggle('scrolled', window.scrollY > 8); }, { passive: true });
 
-  var revealEls = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(entry){
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-    revealEls.forEach(function(el){ io.observe(el); });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add('visible'); });
-  }
+  // Paneeli, jota voi käyttää: järjestelmä aukeaa johtimen päästä tai paneelin näytöltä
+  (function(){
+    var lava = document.getElementById('lava'), kertoo = document.getElementById('kertoo'), palaa = document.getElementById('palaa');
+    var TEKSTIT = {
+      alku: ['Kokeile paneelia.', 'Valitse järjestelmä, niin se aukeaa näytölle.'],
+      ilmanvaihto: ['Ilmanvaihto aukesi.', 'Kosketa nyt tuloilman lämpötilaa, niin näet sen historian.'],
+      historia: ['Historia aukesi rinnalle.', 'Käyrä kertoo, mitä tapahtui. Prosessikuva kertoo, mitä laitteet tekevät nyt.'],
+      lammonjako: ['Lämmönjako aukesi.', 'Paneelissa näkyy järjestelmän oma käyttöliittymä.'],
+      jaahdytys: ['Jäähdytys aukesi.', 'Toinen järjestelmä, sama paneeli.'],
+      olosuhteet: ['Olosuhteet aukesivat.', 'Tällaisen näkymän voi jättää esille myös aulaan.']
+    };
+    function lataa(el){ var k = el && el.querySelector('img[data-src]'); if (k) { k.src = k.getAttribute('data-src'); k.removeAttribute('data-src'); } }
+    function avaa(n){
+      var uusi = lava.querySelector('.nakyma[data-n="' + n + '"]'); if (!uusi) return;
+      lataa(uusi);
+      lava.querySelectorAll('.nakyma').forEach(function(e){ e.classList.toggle('paalla', e === uusi); });
+      var j = n === 'historia' ? 'ilmanvaihto' : n;
+      lava.querySelectorAll('.kimppu').forEach(function(e){ e.classList.toggle('paalla', e.getAttribute('data-k') === j); });
+      lava.querySelectorAll('.jarj').forEach(function(e){ e.setAttribute('aria-pressed', String(e.getAttribute('data-avaa') === j)); });
+      kertoo.innerHTML = '<b>' + TEKSTIT[n][0] + '</b> ' + TEKSTIT[n][1];
+      palaa.hidden = n === 'alku';
+      if (typeof umami !== 'undefined') umami.track('paneeli-kokeilu', { nakyma: n });
+    }
+    document.querySelectorAll('[data-avaa]').forEach(function(e){ e.addEventListener('click', function(){ avaa(e.getAttribute('data-avaa')); }); });
+    window.addEventListener('load', function(){ setTimeout(function(){ lava.querySelectorAll('.nakyma').forEach(lataa); }, 1200); });
+    var nyt = new Date(), kk = function(x){ return (x < 10 ? '0' : '') + x; };
+    document.getElementById('kello').textContent = kk(nyt.getHours()) + '.' + kk(nyt.getMinutes());
+    var v = document.querySelector('.aula video');
+    if (v && window.matchMedia('(prefers-reduced-motion:reduce)').matches) { v.removeAttribute('autoplay'); v.controls = true; v.pause(); }
+  })();
 
   // Painikkeen aihe valmiiksi lomakkeelle (myös tuotesivulta: /?aihe=laina)
   var AIHEET = { tarjous: 'Tarjouspyyntö: R’nL Panel', laina: 'Lainapaneeli kokeiluun' };
