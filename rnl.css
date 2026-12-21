@@ -279,6 +279,7 @@
   @media (prefers-reduced-motion:reduce){
     *{animation:none !important;transition:none !important;}
     .reveal{opacity:1;transform:none;}
+    .eyebrow,h1,.lede,.hero .btn,.hero .btn-outline{opacity:1;transform:none;}
   }
 
   a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
