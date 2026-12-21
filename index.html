@@ -394,6 +394,29 @@
   h1,h2,h3,.eyebrow,nav a,.btn,.btn-outline,.badge,.step-num,.contact-item .label,.contact-item .value,.crumbs,
   .valinta strong,.nro{font-family:"Chakra Petch",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;}
   h1,h2{letter-spacing:0;}
+
+  /* Paneeli yläosassa, ennen ja nyt, suuri kuva (22.12.2026) */
+  .hero-paneeli{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;}
+  .hero-paneeli h1{font-size:clamp(1.9rem,3.6vw,2.6rem);}
+  .hero-kuva{position:relative;z-index:1;margin:0;}
+  .hero-kuva img{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 44px rgba(0,0,0,.6));}
+  .kuvateksti{color:var(--text-dim);font-size:.8rem;margin:12px 0 0;}
+  .ennen-nyt{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .ennen-nyt > div{background:var(--card);border:1px solid var(--border);padding:28px;}
+  .ennen-nyt > .nyt{border-color:var(--accent-dim);}
+  .ennen-nyt h3{margin:0 0 16px;font-size:1.05rem;}
+  .ennen-nyt .ennen h3{color:var(--text-dim);}
+  .ennen-nyt .nyt h3{color:var(--accent);}
+  .ennen-nyt .feature-list{margin:0;}
+  .ennen-nyt .ennen li{color:var(--text-dim);}
+  .ennen-nyt .ennen .feature-list li::before{filter:grayscale(1);opacity:.6;}
+  .historia{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:center;}
+  .historia h2{margin:0 0 14px;text-transform:none;}
+  .historia p{color:var(--text-dim);margin:0 0 16px;}
+  .historia figure{margin:0;}
+  .historia img{width:100%;height:auto;display:block;}
+  .historia .kuvateksti{margin:12px 0 0;}
+  @media (max-width:860px){.hero-paneeli,.historia{grid-template-columns:1fr;gap:32px;} .ennen-nyt{grid-template-columns:1fr;}}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="42bd64be-528b-48d9-8e58-5ce0d96f5cec"></script>
 <script>
@@ -435,8 +458,7 @@
       <img class="logo-tunnus" src="/rnl-tunnus.svg" alt="Rock'n Logic. Less magic. More logic." width="190" height="44">
     </a>
     <nav aria-label="Päävalikko">
-      <a href="#panel" class="nav-cp">R’nL Panel</a>
-      <a href="#prosessi" class="nav-prosessi">Toimitus</a>
+      <a href="/panel/" class="nav-cp">R’nL Panel</a>
       <a href="/panel/kumppanit/">Kumppaneille</a>
       <a href="#meista" class="nav-meista">Meistä</a>
       <a href="#yhteystiedot">Yhteystiedot</a>
@@ -446,40 +468,38 @@
 
 <main id="main-content">
 <section class="hero">
-    <img class="hero-kuvio" src="/rnl-hero.svg?v=3" alt="" aria-hidden="true">
-  <div class="wrap">
+    <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
+  <div class="wrap hero-paneeli">
     <div class="hero-content">
       <p class="eyebrow">R’nL Panel</p>
       <h1>Kohteen järjestelmät yhdestä paneelista</h1>
-      <p class="lede">
-        Kosketuspaneeli rakennusautomaation paikalliseen käyttöön ja aulan näytöksi.
-        Toimii selainpohjaisten järjestelmien kanssa valmistajasta riippumatta.
-      </p>
-      <a class="btn" href="#yhteystiedot" data-umami-event="ota-yhteytta" data-umami-event-sijainti="hero">Ota yhteyttä</a>
-      <a class="btn-outline hero-secondary" href="/panel/" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="hero">Tutustu tuotteeseen</a>
+      <p class="lede">Huoltaja avaa kohteen automaatiojärjestelmät suoraan alakeskuksen ovesta, ilman kannettavaa ja osoitteiden etsimistä. Sama paneeli toimii myös aulan näyttönä.</p>
+      <a class="btn" href="#yhteystiedot" data-aihe="tarjous" data-umami-event="pyyda-tarjous" data-umami-event-sijainti="hero">Pyydä tarjous</a>
+      <a class="btn-outline hero-secondary" href="#yhteystiedot" data-aihe="laina" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="hero">Lainaa paneeli kokeiluun</a>
+    </div>
+    <figure class="hero-kuva"><img src="/rnl-panel.png?v=31" alt="R’nL Panel -kosketuspaneeli, näytöllä kohteen järjestelmät" width="1000" height="675"></figure>
+  </div>
+</section>
+
+<section id="miksi">
+  <div class="wrap">
+    <h2 class="reveal">Miksi paneeli</h2>
+    <p class="section-intro reveal">Kohteessa on usein monta järjestelmää eri valmistajilta.</p>
+    <div class="ennen-nyt">
+      <div class="ennen reveal"><h3>Ilman paneelia</h3><ul class="feature-list"><li>Kannettava mukaan jokaiselle käynnille</li><li>Jokaisella järjestelmällä on oma osoitteensa muistettavana</li><li>Valmistajan oma paneeli näyttää yleensä vain saman valmistajan järjestelmät</li></ul></div>
+      <div class="nyt reveal"><h3>R’nL Panelin kanssa</h3><ul class="feature-list"><li>Paneeli on valmiina alakeskuksen ovessa</li><li>Järjestelmät aukeavat nimellä, yhdellä painalluksella</li><li>Eri valmistajien selainpohjaiset järjestelmät samassa paneelissa</li></ul></div>
     </div>
   </div>
 </section>
 
-<section id="panel">
-  <div class="wrap">
-    <div class="product reveal">
-      <div>
-        <span class="badge">Saatavilla</span>
-        <h2>R’nL Panel: käyttöpaneeli ja aulanäyttö kiinteistöautomaatioon</h2>
-        <p>
-          Kohteen järjestelmät yhdestä paneelista, selkeästi ja hallitusti. Kosketuspaneeli
-          rakennusautomaation paikalliseen käyttöön ja aulan näytöksi, toimitettuna valmiina asennukseen.
-        </p>
-        <ul class="feature-list">
-          <li>Järjestelmäriippumaton: selainpohjaiset automaatiojärjestelmät valmistajasta riippumatta</li><li>Lukittu käyttö: vain määritetyt järjestelmät, asetukset suojattu, ei yhteyttä internetiin</li><li>PoE++, 24 VDC tai 230 VAC, upotusasennus, etupaneeli IP65</li><li>Toimii myös aulanäyttönä: näkymät vaihtuvat itsestään ja näyttö pimenee aikataulun mukaan</li>
-        </ul>
-        <div class="std-row" aria-label="Standardit"><span class="std"><b>CE</b>RED 2014/53/EU</span><span class="std"><b>Turvallisuus</b>EN IEC 62368-1</span><span class="std"><b>Kyberturva</b>EN 18031-1/-2</span><span class="std"><b>PoE++</b>IEEE 802.3bt</span><span class="std"><b>Etupaneeli</b>IP65</span></div>
-        <a class="std-link" href="/panel/" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="tuote-osio-linkki">Tuotesivu: tekniset tiedot, standardit ja kysymykset →</a><br>
-        <a class="btn-outline" href="#yhteystiedot" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="tuote-osio">Pyydä tarjous</a>  <a class="btn-outline" href="/rnl-panel-esite.pdf?v=35" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="tuote-osio">Esite (PDF)</a>
-      </div>
-      <div class="product-visual"><img class="cp-kuva" src="/rnl-panel.png?v=31" alt="R’nL Panel -kosketuspaneeli, näytöllä kohteen järjestelmät" width="1000" height="675" loading="lazy"></div>
+<section id="historia">
+  <div class="wrap historia">
+    <div>
+      <h2>Prosessi ja historia yhtä aikaa</h2>
+      <p>Kun järjestelmä avaa historian omaan ikkunaan, se aukeaa prosessikuvan rinnalle. Vian syytä voi etsiä käyrältä ja seurata samalla, mitä laitteet tekevät.</p>
+      <ul class="feature-list"><li>Jakoa voi säätää, tai historian voi avata koko ruutuun</li><li>Käyrää voi zoomata sormilla tai painikkeilla</li><li>Aloitussivulle pääsee aina yhdellä painalluksella</li></ul>
     </div>
+    <figure><img src="/rnl-panel-historia.webp" alt="R’nL Panel: ilmanvaihtokoneen prosessikuva ja tuloilman lämpötilan historia rinnakkain" width="1400" height="935" loading="lazy"><figcaption class="kuvateksti">Havainnekuva, esimerkkidata.</figcaption></figure>
   </div>
 </section>
 
@@ -490,11 +510,11 @@
     <div class="grid">
       <div class="card reveal">
         <h3>Alakeskuksen ovi</h3>
-        <p>Kohteen järjestelmät aukeavat ovesta yhdellä painalluksella, ilman kannettavaa tietokonetta.</p>
+        <p>Siisti upotus sapluunan avulla. Säädöt ja mittaukset ovat siellä, missä laitteetkin.</p>
       </div>
       <div class="card reveal" style="transition-delay:.08s">
         <h3>Tekniset tilat</h3>
-        <p>Etupaneeli IP65, jatkuva käyttö 24/7. Syöttö PoE++, 24 VDC tai 230 VAC.</p>
+        <p>Etupaneeli on IP65, ja laite on suunniteltu jatkuvaan käyttöön 24/7.</p>
       </div>
       <div class="card reveal" style="transition-delay:.16s">
         <h3>Aulat ja valvomot</h3>
@@ -510,37 +530,34 @@
         <h3>Haluatko kokeilla paneelia omassa kohteessasi?</h3>
         <p>Lainaamme esittelypaneelin sovituksi ajaksi. Kerro, mikä automaatiojärjestelmä kohteessa on.</p>
       </div>
-      <a class="btn" href="#yhteystiedot" data-umami-event="ota-yhteytta" data-umami-event-sijainti="kayttokohteet-cta">Ota yhteyttä →</a>
+      <a class="btn" href="#yhteystiedot" data-aihe="laina" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="kayttokohteet-cta">Lainaa paneeli →</a>
     </div>
   </div>
 </section>
 
-<section id="prosessi">
+<section id="panel">
   <div class="wrap">
-    <h2 class="reveal">Näin saat paneelin</h2>
-    <p class="section-intro reveal">Tiedät etukäteen, mitä toimitus sisältää ja mitä se maksaa.</p>
+    <h2 class="reveal">Valmis asennukseen</h2>
+    <p class="section-intro reveal">Paketissa ovat paneeli, uppoasennuskiinnikkeet, verkkolaite ja 1:1-asennussapluuna. Sovellus on asennettuna.</p>
     <div class="grid">
       <div class="card reveal">
-        <div class="step-num">01</div>
-        <h3>Kohteen tiedot</h3>
-        <p>Kerro kohteen automaatiojärjestelmät ja paneelin paikka. Varmistamme, että paneeli avaa järjestelmät.</p>
+        <h3>Kolme tapaa syöttää virta</h3>
+        <p>PoE++, 24 VDC tai 230 VAC mukana tulevalla verkkolaitteella.</p>
       </div>
       <div class="card reveal" style="transition-delay:.08s">
-        <div class="step-num">02</div>
-        <h3>Tarjous</h3>
-        <p>Tarjouksesta näet, mitä toimitukseen sisältyy ja mitä ei.</p>
+        <h3>Lukittu käyttö</h3>
+        <p>Vain määritetyt järjestelmät aukeavat. Paneeli ei tarvitse internetiä.</p>
       </div>
       <div class="card reveal" style="transition-delay:.16s">
-        <div class="step-num">03</div>
-        <h3>Toimitus</h3>
-        <p>Paneeli, uppoasennuskiinnikkeet, verkkolaite ja asennussapluuna. Sovellus on asennettuna.</p>
+        <h3>Takuu ja päivitykset</h3>
+        <p>Takuu 12 kuukautta. Tietoturvapäivityksiä vähintään viisi vuotta toimituksesta.</p>
       </div>
       <div class="card reveal" style="transition-delay:.24s">
-        <div class="step-num">04</div>
-        <h3>Käyttöönotto ja tuki</h3>
-        <p>Paneeli näyttää heti, vastaako jokainen järjestelmä. Tietoturvapäivityksiä vähintään viisi vuotta toimituksesta.</p>
+        <h3>Asiakirjat luovutukseen</h3>
+        <p>CE-merkintä, standardit ja ohjeet löytyvät yhdestä osoitteesta.</p>
       </div>
     </div>
+    <p style="margin:28px 0 0"><a class="btn-outline" href="/panel/" data-umami-event="control-panel-kiinnostus" data-umami-event-sijainti="valmis-osio">Tekniset tiedot</a> <a class="btn-outline" href="/rnl-panel-esite.pdf?v=35" target="_blank" rel="noopener" data-umami-event="control-panel-esite" data-umami-event-sijainti="valmis-osio">Esite (PDF)</a></p>
   </div>
 </section>
 
@@ -630,6 +647,12 @@
   } else {
     revealEls.forEach(function(el){ el.classList.add('visible'); });
   }
+
+  // Painikkeen aihe valmiiksi lomakkeelle (myös tuotesivulta: /?aihe=laina)
+  var AIHEET = { tarjous: 'Tarjouspyyntö: R’nL Panel', laina: 'Lainapaneeli kokeiluun' };
+  function asetaAihe(a) { var k = document.getElementById('cf-topic'); if (k && Object.prototype.hasOwnProperty.call(AIHEET, a)) k.value = AIHEET[a]; }
+  document.querySelectorAll('[data-aihe]').forEach(function(el){ el.addEventListener('click', function(){ asetaAihe(el.getAttribute('data-aihe')); }); });
+  asetaAihe((/[?&]aihe=([a-z]+)/.exec(location.search) || [])[1]);
 
   var contactForm = document.getElementById('contact-form');
   if (contactForm) {
