@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:29e8473a-a3e2-4123-b373-fc8e053afd50",
+  "serialNumber": "urn:uuid:430289e0-8215-439d-8e5a-ddf4e507c1a5",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-17T08:46:04Z",
+    "timestamp": "2026-12-22T22:07:18Z",
     "supplier": {
       "name": "Rock'n Logic Oy",
       "url": [
@@ -13,10 +13,10 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "pkg:generic/rocknlogic/rnl-panel@0.51.0",
+      "bom-ref": "pkg:generic/rocknlogic/rnl-panel@1.1.3",
       "name": "R'nL Panel",
-      "version": "0.51.0",
-      "purl": "pkg:generic/rocknlogic/rnl-panel@0.51.0",
+      "version": "1.1.3",
+      "purl": "pkg:generic/rocknlogic/rnl-panel@1.1.3",
       "supplier": {
         "name": "Rock'n Logic Oy"
       },
@@ -33,8 +33,8 @@
     {
       "type": "file",
       "bom-ref": "aloitussivu",
-      "name": "a.html (R'nL Panel -aloitussivu)",
-      "version": "0.51.0",
+      "name": "index.html (R'nL Panel -aloitussivu)",
+      "version": "1.1.3",
       "supplier": {
         "name": "Rock'n Logic Oy"
       },
@@ -48,7 +48,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d0802a1cdb694b669ae4b6429be4224b84e833e1ebc77daf9038e9ff49968ef3"
+          "content": "e6120e473aadfaffcdd846780be6fdd8630ba4e7cec1d4f0dfda3b5563b986ff"
         }
       ]
     },
@@ -77,14 +77,41 @@
           "url": "https://github.com/m4rc1e/Chakra-Petch"
         }
       ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "mozilla-ca-certificate-program,-juurivarmenteet",
+      "name": "Mozilla CA Certificate Program, juurivarmenteet",
+      "version": "ca-certificates 20261130",
+      "author": "Mozilla",
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b918b8b1a591680e401da3b0d4226d6fad4dada17e1e0186520da2b4b9e88355"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://wiki.mozilla.org/CA"
+        }
+      ]
     }
   ],
   "dependencies": [
     {
-      "ref": "pkg:generic/rocknlogic/rnl-panel@0.51.0",
+      "ref": "pkg:generic/rocknlogic/rnl-panel@1.1.3",
       "dependsOn": [
         "aloitussivu",
-        "chakra-petch-semibold"
+        "chakra-petch-semibold",
+        "mozilla-ca-certificate-program,-juurivarmenteet"
       ]
     }
   ]
