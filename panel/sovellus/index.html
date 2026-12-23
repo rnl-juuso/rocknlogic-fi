@@ -43,7 +43,7 @@
     <div>
       <p class="crumbs"><a href="/">Etusivu</a> / <a href="/panel/">R’nL Panel</a> / Sovellus</p>
       <h1><span class="yksi">Tehty automaatiolle</span></h1>
-      <p class="lede">R’nL Panelin sydän on sovellus, jonka olemme kehittäneet itse. Se on suunniteltu kohteisiin, joissa käyttäjät vaihtuvat ja paneelin pitää toimia ympäri vuorokauden.</p>
+      <p class="lede">R’nL Panelin sydän on sovellus, jonka olemme kehittäneet itse rakennusautomaation arkea varten. Se pitää käytön selkeänä silloinkin, kun käyttäjät vaihtuvat ja paneeli on päällä ympäri vuorokauden.</p>
       <div class="napit"><a class="btn" href="/?aihe=laina#yhteystiedot" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="sovellus">Lainaa kokeiluun</a><a class="btn-outline" href="/panel/">Tekniset tiedot</a></div>
     </div>
     <div class="paneeli"><img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156"><div class="ruutu"><img src="/kuvat/sovellus-lepotila.webp" alt="R’nL Panel lepotilassa: logo, kellonaika ja päivä" width="1440" height="810"></div></div>
@@ -56,19 +56,19 @@
 </section>
 <section class="rivi">
   <div class="wrap kaksi">
-    <div><h2>Yhteyskatko näkyy aloitussivulla</h2><p class="teksti">Jos järjestelmään ei saada yhteyttä, näet sen jo aloitussivulta. Samalla näet, kuinka kauan katko on kestänyt.</p><p class="teksti">Kun aloitussivu on näkyvissä, paneeli tarkistaa yhteyden minuutin välein. Ilmoitus katkosta tulee noin viiden minuutin kuluttua, joten lyhyet katkot eivät näy turhaan.</p></div>
+    <div><h2>Yhteyskatko näkyy aloitussivulla</h2><p class="teksti">Jos yhteys järjestelmään katkeaa, sen näkee suoraan aloitussivulta. Samalla näkyy, kuinka kauan katko on kestänyt.</p><p class="teksti">Paneeli tarkistaa yhteyden minuutin välein aina, kun aloitussivu on näkyvissä. Katko tulee näkyviin noin viiden minuutin kuluttua, jotta hetkelliset häiriöt eivät aiheuta turhia ilmoituksia.</p></div>
     <img class="ruutukuva" src="/kuvat/sovellus-yhteys.webp" alt="Aloitussivu kertoo: Alakeskus 1, ei yhteyttä 5 min" width="800" height="450" loading="lazy">
   </div>
 </section>
 <section class="rivi">
   <div class="wrap kaksi kaanto">
-    <div><h2>Selkeä viesti virhekoodin sijaan</h2><p class="teksti">Jos järjestelmä ei vastaa, paneeli kertoo sen suomeksi. Voit yrittää uudelleen tai palata aloitussivulle.</p><p class="teksti">Paneeli palaa aloitussivulle myös itsestään minuutin kuluttua.</p></div>
+    <div><h2>Selkeä viesti virhekoodin sijaan</h2><p class="teksti">Kun järjestelmä ei vastaa, paneeli kertoo siitä selkeästi suomeksi selaimen virhesivun sijaan. Samasta näkymästä voi yrittää uudelleen tai palata aloitussivulle.</p><p class="teksti">Jos viestiin ei reagoida, paneeli palaa itsestään aloitussivulle minuutin kuluttua.</p></div>
     <img class="ruutukuva" src="/kuvat/sovellus-viesti.webp" alt="Paneelin viesti: Järjestelmä ei vastaa juuri nyt" width="960" height="540" loading="lazy">
   </div>
 </section>
 <section class="rivi">
   <div class="wrap kaksi">
-    <div><h2>Kaksi näkymää rinnakkain</h2><p class="teksti">Kun järjestelmä avaa uuden ikkunan, se avautuu edellisen viereen. Näin voit seurata samalla näytöllä esimerkiksi grafiikkaa ja historiaa. Näkymien sisältö tulee automaatiojärjestelmästä.</p><p class="teksti">Voit jakaa näytön myös itse painikkeella. Ikkunoiden kokoa voi muuttaa sormella, ja ikkunan voi avata koko ruudulle.</p></div>
+    <div><h2>Kaksi näkymää rinnakkain</h2><p class="teksti">Kun järjestelmä avaa uuden ikkunan, se asettuu edellisen viereen, ja esimerkiksi grafiikkaa ja historiaa voi seurata samalla näytöllä. Näkymien sisältö tulee automaatiojärjestelmästä.</p><p class="teksti">Näytön voi jakaa myös painikkeella. Ikkunoiden kokoa muutetaan sormella vetämällä, ja tarvittaessa ikkunan saa koko ruudulle.</p></div>
     <svg class="kaavio" viewBox="0 0 640 360" role="img" aria-label="Havainnekuva: järjestelmän grafiikka vasemmalla, historia oikealla, jako säädettävissä">
       <path class="k0" d="M14 1H639V346L625 359H1V14Z"/><path class="k1" d="M24 24H376V336H24Z"/><path class="k1" d="M400 24H616V336H400Z"/>
       <path class="k2" d="M388 24V336"/><path class="k3" d="M388 156l-9 24 9 24 9-24z"/>
@@ -79,7 +79,7 @@
 </section>
 <section class="rivi">
   <div class="wrap kaksi kaanto">
-    <div><h2>Lepotila tauon ajaksi</h2><p class="teksti">Kun järjestelmää ei ole käytetty puoleen tuntiin, paneeli siirtyy lepotilaan ja näytölle tulee kello. Kosketus avaa aloitussivun, joten edellisen käyttäjän näkymä ei jää esiin.</p><p class="teksti">Käyttäjätunnukset ja uloskirjautuminen määritellään automaatiojärjestelmässä.</p></div>
+    <div><h2>Lepotila tauon ajaksi</h2><p class="teksti">Kun järjestelmää ei ole käytetty puoleen tuntiin, paneeli siirtyy lepotilaan ja näyttää kellonajan. Kosketus herättää sen aloitussivulle, joten edellisen käyttäjän näkymä ei jää esiin.</p><p class="teksti">Käyttäjätunnukset ja uloskirjautuminen määritellään automaatiojärjestelmässä.</p></div>
     <svg class="kaavio" viewBox="0 0 640 300" role="img" aria-label="Käytön jälkeen puolen tunnin tauko, sitten lepotila ja paluu aloitussivulle">
       <path class="k0" d="M14 1H639V286L625 299H1V14Z"/>
       <path class="k5" d="M110 120H530"/><path class="k2" d="M110 120H320"/>
@@ -92,7 +92,7 @@
 </section>
 <section class="rivi">
   <div class="wrap kaksi">
-    <div><h2>Aula- ja infonäyttö</h2><p class="teksti">Paneeli esittää valitsemasi sivut automaattisesti. Määrität itse, kuinka usein sivu vaihtuu ja mihin aikaan näyttö on päällä. Paneeli osaa myös kirjautua tavallisella kirjautumislomakkeella. Jos sivu ei avaudu, paneeli lataa sen uudelleen.</p><p class="teksti">Aulassa kosketus on estetty. Valvomossa sen voi sallia, jolloin paneelilla voi myös käyttää järjestelmää.</p></div>
+    <div><h2>Aula- ja infonäyttö</h2><p class="teksti">Aulassa paneeli esittää valitut sivut automaattisesti vuorotellen. Vaihtovälin ja näytön päälläoloajat voi määrittää itse, ja paneeli osaa kirjautua sivuille, joilla on tavallinen kirjautumislomake.</p><p class="teksti">Kosketus on oletuksena estetty. Valvomossa sen voi sallia, jolloin samalta näytöltä voi myös käyttää järjestelmää.</p></div>
     <svg class="kaavio" viewBox="0 0 640 300" role="img" aria-label="Esimerkki aulanäytön vuorokaudesta: näyttö on päällä kello 7–18 ja pimeänä yöllä">
       <path class="k0" d="M14 1H639V286L625 299H1V14Z"/><text x="40" y="52" class="v">Esimerkki arkipäivästä</text>
       <path class="k1" d="M40 110H600V170H40Z"/><path class="k6" d="M203.3 110H460V170H203.3Z"/>
@@ -106,10 +106,10 @@
   <div class="wrap">
     <h2>Suojattu ja valmistajasta riippumaton</h2>
     <div class="grid grid-2">
-      <div class="card"><h3>Lukittu käyttö</h3><p>Paneelista ei pääse muihin sovelluksiin eikä laitteen asetuksiin, eikä sillä voi selata verkkoa vapaasti. Paneelin omat asetukset on suojattu koodilla.</p></div>
-      <div class="card"><h3>Päivitykset vain meiltä</h3><p>Paneeli hyväksyy vain Rock’n Logicin allekirjoittaman sovelluksen. Jos käyttöliittymän päivitys epäonnistuu, paneeli palauttaa edellisen version käyttöön.</p></div>
-      <div class="card"><h3>Etähuolto kiinteistön luvalla</h3><p>Etähuoltoon tarvitaan aina kiinteistön lupa. Lupa on voimassa kaksi tuntia kerrallaan. Yhteys on salattu, eikä sen kautta pääse kiinteistön muuhun verkkoon.</p></div>
-      <div class="card"><h3>Riippumaton valmistajasta</h3><p>Paneeli avaa järjestelmän samalla tavalla kuin selain. Automaatiojärjestelmään ei tarvitse asentaa mitään.</p></div>
+      <div class="card"><h3>Lukittu käyttö</h3><p>Paneelilta ei pääse muihin sovelluksiin, laitteen asetuksiin eikä vapaaseen selailuun, ja paneelin omat asetukset on suojattu koodilla.</p></div>
+      <div class="card"><h3>Päivitykset vain meiltä</h3><p>Paneeli hyväksyy vain Rock’n Logicin allekirjoittaman sovelluksen. Jos käyttöliittymän päivitys epäonnistuu, edellinen versio palautuu käyttöön automaattisesti.</p></div>
+      <div class="card"><h3>Etähuolto kiinteistön luvalla</h3><p>Etähuolto vaatii aina kiinteistön luvan, joka on voimassa kaksi tuntia kerrallaan. Salattu yhteys ulottuu vain paneeliin, ei kiinteistön muuhun verkkoon.</p></div>
+      <div class="card"><h3>Riippumaton valmistajasta</h3><p>Paneeli avaa järjestelmän samalla tavalla kuin selain, joten automaatiojärjestelmään ei tarvitse asentaa mitään.</p></div>
     </div>
   </div>
 </section>
@@ -132,7 +132,7 @@
 <section>
   <div class="wrap">
     <div class="inline-cta">
-      <div><h2>Kokeile omassa kohteessasi</h2><p class="teksti">Saat meiltä esittelypaneelin lainaksi. Voit kokeilla sitä oman järjestelmäsi kanssa ennen ostopäätöstä.</p></div>
+      <div><h2>Kokeile omassa kohteessasi</h2><p class="teksti">Esittelypaneelin saa lainaksi, joten voit kokeilla sitä oman järjestelmäsi kanssa ennen ostopäätöstä.</p></div>
       <a class="btn" href="/?aihe=laina#yhteystiedot" data-umami-event="lainaa-paneeli" data-umami-event-sijainti="sovellus-cta">Lainaa paneeli →</a>
     </div>
   </div>
