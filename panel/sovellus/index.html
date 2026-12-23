@@ -79,27 +79,27 @@
 </section>
 <section class="rivi">
   <div class="wrap kaksi kaanto">
-    <div><h2>Unohtunut kirjautuminen ei jää auki</h2><p class="teksti">Puolen tunnin tauon jälkeen näyttö siirtyy lepotilaan. Seuraava kosketus sulkee avoimet istunnot ja tuo aloitussivun esiin.</p><p class="teksti">Seuraava käyttäjä kirjautuu omilla tunnuksillaan.</p></div>
-    <svg class="kaavio" viewBox="0 0 640 300" role="img" aria-label="Käytön jälkeen puolen tunnin tauko, sitten lepotila ja istuntojen sulkeminen">
+    <div><h2>Seuraava käyttäjä aloittaa alusta</h2><p class="teksti">Jos järjestelmän näkymä jää auki, näyttö siirtyy puolen tunnin tauon jälkeen lepotilaan. Seuraava kosketus tuo esiin aloitussivun, ei edellisen käyttäjän näkymää.</p><p class="teksti">Käyttäjätunnukset, uloskirjautuminen ja istunnon kesto määritellään automaatiojärjestelmässä.</p></div>
+    <svg class="kaavio" viewBox="0 0 640 300" role="img" aria-label="Käytön jälkeen puolen tunnin tauko, sitten lepotila ja paluu aloitussivulle">
       <path class="k0" d="M14 1H639V286L625 299H1V14Z"/>
       <path class="k5" d="M110 120H530"/><path class="k2" d="M110 120H320"/>
       <circle cx="110" cy="120" r="9" class="k6"/><circle cx="320" cy="120" r="9" class="k6"/><circle cx="530" cy="120" r="9" class="k7"/>
       <text x="110" y="84" text-anchor="middle">Käyttö</text><text x="320" y="84" text-anchor="middle">Lepotila</text><text x="530" y="84" text-anchor="middle">Uusi käyttäjä</text>
       <text x="215" y="150" text-anchor="middle" class="v">30 min</text>
-      <text x="110" y="184" text-anchor="middle" class="v">Istunto auki</text><text x="320" y="184" text-anchor="middle" class="v">Näyttö lepää</text><text x="530" y="184" text-anchor="middle" class="v">Istunnot suljettu</text>
+      <text x="110" y="184" text-anchor="middle" class="v">Näkymä auki</text><text x="320" y="184" text-anchor="middle" class="v">Näyttö lepää</text><text x="530" y="184" text-anchor="middle" class="v">Aloitussivu</text>
       <text x="320" y="248" text-anchor="middle" class="v">Kosketus herättää paneelin aloitussivulle.</text></svg>
   </div>
 </section>
 <section class="rivi">
   <div class="wrap kaksi">
-    <div><h2>Aulanäyttö hoitaa itsensä</h2><p class="teksti">Paneeli kirjautuu järjestelmään, vaihtaa valittuja näkymiä ja pimenee yöksi. Jos näkymä ei lataudu oikein, paneeli lataa sen uudelleen.</p><p class="teksti">Kosketus on estetty, ellei sitä erikseen sallita. Valvomossa kosketuksen voi sallia, jolloin järjestelmää myös käytetään samalta näytöltä.</p></div>
+    <div><h2>Aulanäyttö hoitaa itsensä</h2><p class="teksti">Paneeli kirjautuu järjestelmään, vaihtaa valittuja näkymiä ja on päällä valittuina aikoina. Jos näkymä ei lataudu oikein, paneeli lataa sen uudelleen.</p><p class="teksti">Kosketus on estetty, ellei sitä erikseen sallita. Valvomossa kosketuksen voi sallia, jolloin järjestelmää myös käytetään samalta näytöltä.</p></div>
     <svg class="kaavio" viewBox="0 0 640 300" role="img" aria-label="Esimerkki aulanäytön vuorokaudesta: näyttö on päällä kello 7–18 ja pimeänä yöllä">
       <path class="k0" d="M14 1H639V286L625 299H1V14Z"/><text x="40" y="52" class="v">Esimerkki arkipäivästä</text>
       <path class="k1" d="M40 110H600V170H40Z"/><path class="k6" d="M203.3 110H460V170H203.3Z"/>
       <text x="331" y="147" text-anchor="middle" class="t">Näkymät vaihtuvat</text><text x="121" y="147" text-anchor="middle" class="v">Pimeä</text><text x="530" y="147" text-anchor="middle" class="v">Pimeä</text>
       <path class="k5" d="M40 170V188M203.3 170V188M460 170V188M600 170V188"/>
       <text x="40" y="214" class="v">0</text><text x="203" y="214" text-anchor="middle" class="v">7</text><text x="460" y="214" text-anchor="middle" class="v">18</text><text x="600" y="214" text-anchor="end" class="v">24</text>
-      <text x="40" y="262" class="v">Aikataulu asetetaan kohteen mukaan.</text></svg>
+      <text x="40" y="262" class="v">Päälläoloajat voi valita itse, myös aina päällä.</text></svg>
   </div>
 </section>
 <section>
@@ -121,7 +121,7 @@
       <tbody>
         <tr><th scope="row">Virta</th><td data-n="Tabletti">Akku ja laturi</td><td data-n="R’nL Panel">PoE++, 24&nbsp;VDC tai 230&nbsp;VAC</td></tr>
         <tr><th scope="row">Käyttö</th><td data-n="Tabletti">Sovelluksia ja asetuksia vapaasti</td><td data-n="R’nL Panel">Lukittu määritettyihin järjestelmiin</td></tr>
-        <tr><th scope="row">Kirjautuminen</th><td data-n="Tabletti">Istunto voi jäädä auki</td><td data-n="R’nL Panel">Istunto suljetaan tauon jälkeen</td></tr>
+        <tr><th scope="row">Tauon jälkeen</th><td data-n="Tabletti">Edellinen näkymä voi jäädä auki</td><td data-n="R’nL Panel">Paluu aloitussivulle</td></tr>
         <tr><th scope="row">Yhteyskatko</th><td data-n="Tabletti">Selaimen virhesivu</td><td data-n="R’nL Panel">Selkeä viesti ja katkon kesto</td></tr>
         <tr><th scope="row">Asennus</th><td data-n="Tabletti">Erillinen teline</td><td data-n="R’nL Panel">Siisti upotus, etupaneeli IP65</td></tr>
         <tr><th scope="row">Tuki</th><td data-n="Tabletti">Kuluttajalaitteen tuki</td><td data-n="R’nL Panel">Suoraan sovelluksen tekijältä</td></tr>
