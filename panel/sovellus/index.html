@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R’nL Panelin sovellus | Rock’n Logic</title>
-<meta name="description" content="R’nL Panelissa on Rock’n Logicin oma sovellus, joka on suunniteltu rakennusautomaation käyttöön: yhteyden valvonta, jaettu näyttö, lukittu käyttö ja aulanäyttö.">
+<meta name="description" content="R’nL Panelissa on Rock’n Logicin oma sovellus, joka on suunniteltu rakennusautomaation käyttöön: yhteyden valvonta, jaettu näyttö, lukittu käyttö, etädiagnostiikka ja aulanäyttö.">
 <link rel="canonical" href="https://rocknlogic.fi/panel/sovellus/">
 <meta name="theme-color" content="#0a0c0f">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rock'n Logic Oy">
 <meta property="og:locale" content="fi_FI">
 <meta property="og:title" content="R’nL Panelin sovellus">
-<meta property="og:description" content="R’nL Panelissa on Rock’n Logicin oma sovellus, joka on suunniteltu rakennusautomaation käyttöön: yhteyden valvonta, jaettu näyttö, lukittu käyttö ja aulanäyttö.">
+<meta property="og:description" content="R’nL Panelissa on Rock’n Logicin oma sovellus, joka on suunniteltu rakennusautomaation käyttöön: yhteyden valvonta, jaettu näyttö, lukittu käyttö, etädiagnostiikka ja aulanäyttö.">
 <meta property="og:url" content="https://rocknlogic.fi/panel/sovellus/">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
@@ -102,13 +102,26 @@
       <text x="40" y="262" class="v">Ajat voi valita itse. Näyttö voi olla myös aina päällä.</text></svg>
   </div>
 </section>
+<section class="rivi">
+  <div class="wrap kaksi kaanto">
+    <div><h2>Etädiagnostiikka ja etähuolto</h2><p class="teksti">Jos paneelin käytössä on ongelma, voimme selvittää sen etänä kiinteistön luvalla. Diagnostiikka kertoo paneelin kunnon, verkkoasetukset ja viimeisimmät tapahtumat, ja näemme myös saman näkymän kuin käyttäjä. Usein vika korjaantuu saman tien muuttamalla paneelin asetuksia tai päivittämällä sovellus.</p><p class="teksti">Lupa annetaan paneelin asetuksista kahdeksi tunniksi kerrallaan. Salattu yhteys ulottuu vain paneeliin, ei kiinteistön muuhun verkkoon.</p></div>
+    <svg class="kaavio" viewBox="0 0 640 300" role="img" aria-label="Kiinteistö antaa luvan, sen jälkeen diagnostiikka ja korjaus etänä enintään kahden tunnin ajan">
+      <path class="k0" d="M14 1H639V286L625 299H1V14Z"/>
+      <path class="k2" d="M110 120H530"/>
+      <circle cx="110" cy="120" r="9" class="k7"/><circle cx="320" cy="120" r="9" class="k6"/><circle cx="530" cy="120" r="9" class="k6"/>
+      <text x="110" y="84" text-anchor="middle">Lupa</text><text x="320" y="84" text-anchor="middle">Diagnostiikka</text><text x="530" y="84" text-anchor="middle">Korjaus</text>
+      <text x="110" y="160" text-anchor="middle" class="v">Kiinteistö sallii</text><text x="110" y="184" text-anchor="middle" class="v">etähuollon</text>
+      <text x="320" y="160" text-anchor="middle" class="v">Kunto, verkko</text><text x="320" y="184" text-anchor="middle" class="v">ja tapahtumat</text>
+      <text x="530" y="160" text-anchor="middle" class="v">Asetukset</text><text x="530" y="184" text-anchor="middle" class="v">tai päivitys</text>
+      <text x="320" y="248" text-anchor="middle" class="v">Yhteys sulkeutuu itsestään kahden tunnin kuluttua.</text></svg>
+  </div>
+</section>
 <section>
   <div class="wrap">
     <h2>Suojattu ja valmistajasta riippumaton</h2>
-    <div class="grid grid-2">
+    <div class="grid grid-3">
       <div class="card"><h3>Lukittu käyttö</h3><p>Paneelilta ei pääse muihin sovelluksiin, laitteen asetuksiin eikä vapaaseen selailuun, ja paneelin omat asetukset on suojattu koodilla.</p></div>
       <div class="card"><h3>Päivitykset vain meiltä</h3><p>Paneeli hyväksyy vain Rock’n Logicin allekirjoittaman sovelluksen. Jos käyttöliittymän päivitys epäonnistuu, edellinen versio palautuu käyttöön automaattisesti.</p></div>
-      <div class="card"><h3>Etähuolto kiinteistön luvalla</h3><p>Etähuolto vaatii aina kiinteistön luvan, joka on voimassa kaksi tuntia kerrallaan. Salattu yhteys ulottuu vain paneeliin, ei kiinteistön muuhun verkkoon.</p></div>
       <div class="card"><h3>Riippumaton valmistajasta</h3><p>Paneeli avaa järjestelmän samalla tavalla kuin selain, joten automaatiojärjestelmään ei tarvitse asentaa mitään.</p></div>
     </div>
   </div>
@@ -128,7 +141,7 @@
         <tr><th scope="row">Sähkökatkon jälkeen</th><td data-n="Tabletti">Näytölle voi jäädä painike tai hyväksyntä, jolloin sovellus ei käynnisty itsestään</td><td data-n="R’nL Panel">Käynnistyy itsestään ja avaa aloitussivun tai jatkaa aulanäyttönä</td></tr>
         <tr><th scope="row">Käyttö</th><td data-n="Tabletti">Kaikki sovellukset ja asetukset käytettävissä</td><td data-n="R’nL Panel">Vain tähän käyttöön tarkoitettu sovellus</td></tr>
         <tr><th scope="row">Yhteyskatko</th><td data-n="Tabletti">Selaimen virhesivu</td><td data-n="R’nL Panel">Selkeä viesti ja katkon kesto</td></tr>
-        <tr><th scope="row">Tuki</th><td data-n="Tabletti">Laite, selain ja teline eri toimittajilta</td><td data-n="R’nL Panel">Laite, sovellus ja tuki samalta toimittajalta</td></tr>
+        <tr><th scope="row">Tuki</th><td data-n="Tabletti">Laite, selain ja teline eri toimittajilta</td><td data-n="R’nL Panel">Laite, sovellus ja etädiagnostiikka samalta toimittajalta</td></tr>
       </tbody>
     </table></div>
     <div class="vertailu-standardit">
