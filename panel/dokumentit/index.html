@@ -12,16 +12,9 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/rnl.css?v=2">
-<link rel="stylesheet" href="/rnl-panel.css?v=4">
-<style>
-  .doc-list{list-style:none;padding:0;margin:0 0 8px;border-top:1px solid var(--border);}
-  .doc-list li{display:flex;justify-content:space-between;gap:16px;padding:14px 2px;border-bottom:1px solid var(--border);}
-  .doc-list li span{color:var(--text-dim);font-size:.9rem;white-space:nowrap;}
-  .huom{color:var(--text-dim);font-size:.9rem;}
-  .prose h2{margin-top:38px;}
-</style>
+<link rel="stylesheet" href="/rnl-panel.css?v=5">
 </head>
-<body>
+<body class="sivu alasivu">
 <a class="skip-link" href="#main-content">Siirry sisältöön</a>
 <header>
   <div class="wrap">
@@ -41,82 +34,109 @@
   <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
   <div class="wrap">
     <div class="hero-content">
-      <p class="eyebrow">R’nL Panel</p>
+      <p class="crumbs"><a href="/">Etusivu</a> / <a href="/panel/">R’nL Panel</a> / Dokumentit</p>
       <h1>Dokumentit</h1>
-      <p class="lede">Paneelin vaatimustenmukaisuus, ohjeet ja turvallisuustiedot yhdessä paikassa. Linkki tälle sivulle on paneelin tarrassa.</p>
+      <p class="lede">Paneelin vaatimustenmukaisuuteen, käyttöön ja tietoturvaan liittyvät asiakirjat on koottu tälle sivulle. Linkki sivulle on myös paneelin tarrassa.</p>
     </div>
   </div>
 </section>
 <section>
   <div class="wrap">
-    <div class="prose">
-
-      <h2>Vaatimustenmukaisuus (CE)</h2>
-      <p>R’nL Panel on teollisuuskäyttöön suunniteltu 15,6 tuuman kosketuspaneeli, johon on asennettu Rock’n Logicin R’nL Panel -sovellus.</p>
-      <ul class="doc-list">
-        <li><a href="/panel/dokumentit/rnl-panel-eu-vakuutus-valmistaja.pdf" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="eu-vakuutus">Laitealustan valmistajan EU-vaatimustenmukaisuusvakuutus (englanniksi)</a><span>PDF</span></li>
-      </ul>
-      <p><strong>Laite:</strong> R’nL Panel 15,6" (laitealusta CX3576-Z)<br>
+    <h2>Vaatimusten&shy;mukaisuus (CE)</h2>
+    <p class="section-intro">R’nL Panel on teollisuuskäyttöön suunniteltu 15,6 tuuman kosketuspaneeli, johon on asennettu Rock’n Logicin R’nL Panel -sovellus.</p>
+    <p class="teksti-pieni"><strong>Laite:</strong> R’nL Panel 15,6" (laitealusta CX3576-Z)<br>
          <strong>Valmistaja:</strong> Rock’n Logic Oy, 04430 Järvenpää, info@rocknlogic.fi</p>
-      <p>Rock’n Logic vakuuttaa, että radiolaite on radiolaitedirektiivin 2014/53/EU ja RoHS-direktiivin 2011/65/EU mukainen. Vakuutus perustuu laitealustan valmistajan testeihin ja vaatimustenmukaisuusvakuutukseen (yllä).</p>
-
-      <h2>Ehdot</h2>
-      <p>Kauppaan sovelletaan näitä ehtoja, kun tarjouksessa tai tilausvahvistuksessa viitataan niihin.</p>
-      <ul class="doc-list">
-        <li><a href="/panel/dokumentit/rnl-panel-myynti-ja-toimitusehdot.pdf?v=1.0d" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="myyntiehdot">Myynti- ja toimitusehdot (yritysasiakkaat), versio 1.0, 17.12.2026</a><span>PDF</span></li>
-        <li><a href="/panel/dokumentit/rnl-panel-ohjelmiston-kayttoehdot.pdf?v=1.0d" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="kayttoehdot">Ohjelmiston käyttöehdot, versio 1.0, 17.12.2026</a><span>PDF</span></li>
-      </ul>
-
-      <h2>Ohjeet</h2>
-      <ul class="doc-list">
-        <li><a href="/rnl-panel-asennusohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="asennusohje">Asennusohje (asentajalle)</a><span>PDF</span></li>
-        <li><a href="/rnl-panel-pikaohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="pikaohje">Käyttäjän pikaohje</a><span>PDF</span></li>
-        <li><a href="/rnl-panel-infonaytto-ohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="nayttotila">Näyttötila (aulanäyttö)</a><span>PDF</span></li>
-        <li><a href="/rnl-panel-turvallisuus.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="turvallisuus">Turvallisuus ja etähuolto (kiinteistölle ja IT:lle)</a><span>PDF</span></li>
-      </ul>
-
-      <h2>Turvallisuustiedot</h2>
-      <ul>
-        <li>Sähköasennukset saa tehdä vain sähköalan ammattilainen.</li>
-        <li>Syöttö PoE++ (IEEE 802.3bt) tai 24 VDC. Älä käytä molempia yhtä aikaa.</li>
-        <li>Sisäkäyttöön, kuivaan tilaan. Huolehdi upotetun paneelin tuuletuksesta.</li>
-        <li>Älä avaa laitetta. Viallisen paneelin korjaa tai vaihtaa Rock’n Logic.</li>
-        <li>Paneeli on käyttöliittymä, ei turvallisuus- tai hälytyslaite. Kohteen säätö ja hälytykset toimivat automaatiojärjestelmässä paneelista riippumatta.</li>
-      </ul>
-
-      <h2 id="tietoturva">Tietoturva</h2>
-      <p>R’nL Panel on suunniteltu automaatioverkkoon, jossa tietoturvan on oltava kunnossa. Siksi paneeli on suljettu laite, joka tekee vain sen, mitä sille on määritetty.</p>
-      <ul>
-        <li><strong>Ei internet-riippuvuutta.</strong> Paneeli avaa kohteen järjestelmät suoraan kohteen omassa verkossa. Ulos se ottaa yhteyden vain, jos siihen on määritetty pilvivalvomo tai kiinteistö on sallinut etähuollon. Paneeliin ei avata yhteyksiä verkon ulkopuolelta.</li>
-        <li><strong>Etähuolto vain luvalla.</strong> Kiinteistö sallii etähuollon paneelin asetuksista kahdeksi tunniksi kerrallaan. Yhteys on salattu, ulottuu vain paneeliin eikä kiinteistön muuhun verkkoon, ja avaukset kirjataan.</li>
-        <li><strong>Lukittu laite.</strong> Paneelilla ei voi avata muita sovelluksia, laitteen asetuksia, USB-tiedostoja tai kehittäjätoimintoja, eikä siihen voi asentaa ohjelmia.</li>
-        <li><strong>Allekirjoitetut päivitykset.</strong> Paneeli hyväksyy vain Rock’n Logicin allekirjoittaman sovelluksen. Jos käyttöliittymän päivitys epäonnistuu, edellinen versio palautuu käyttöön automaattisesti.</li>
-        <li><strong>Varmenteiden tarkistus.</strong> Internetissä olevan järjestelmän, kuten pilvivalvomon, varmenne tarkistetaan aina. Kohteen omassa verkossa tarkistus otetaan käyttöön kohteen vaatimusten mukaan. Silloin järjestelmän varmenne hyväksytään kerran, eikä paneeli avaa järjestelmää vaihtuneella varmenteella ennen uutta hyväksyntää.</li>
-        <li><strong>Suojatut koodit ja salasanat.</strong> Huoltotila aukeaa vain laitekohtaisella koodilla, ja väärät yritykset lukitsevat sen. Salasanat tallennetaan tiivisteinä, järjestelmien tunnukset salattuina ja salausavaimet laitteen suojattuun avainvarastoon.</li>
-        <li><strong>Salaamattomat yhteydet näkyvät.</strong> Jos kohteen järjestelmä tukee vain salaamatonta http-yhteyttä, paneelin asetuksissa näkyy siitä merkintä ja suositus salatusta yhteydestä.</li>
-        <li><strong>Ei käyttäjätietojen keruuta.</strong> Paneeli ei kerää tietoja käyttäjistä eikä lähetä tietoja itsestään.</li>
-        <li><strong>Testattu joka versiossa.</strong> Jokainen sovellusversio käy läpi yli 700 automaattista tarkistusta, mukaan lukien kuormitus- ja hyökkäystestit, ennen julkaisua.</li>
-      </ul>
-      <p><strong>Laite</strong> täyttää radiolaitteiden kyberturvastandardit EN 18031-1 ja EN 18031-2 (laitealustan valmistajan todistus). <strong>Sovellus</strong> on suunniteltu samojen vaatimusten mukaisesti.</p>
-      <p><strong>Tukiaika:</strong> R’nL Panel -sovellukseen toimitetaan tietoturvapäivityksiä vähintään viiden vuoden ajan paneelin toimituksesta. Päivitykset asennetaan etähuollon kautta kiinteistön luvalla tai huoltokäynnillä. Rock’n Logic vastaa koko paneelin tietoturvasta: laitealustan käyttöjärjestelmän päivitykset toimitetaan paneeleihin samalla menettelyllä, kun laitealustan toimittaja julkaisee ne.</p>
-      <p><strong>Tietoturvaongelman ilmoittaminen:</strong> lähetä viesti osoitteeseen <a href="mailto:info@rocknlogic.fi?subject=R%E2%80%99nL%20Panel%3A%20tietoturvailmoitus">info@rocknlogic.fi</a> otsikolla "tietoturvailmoitus" ja kerro sovelluksen versio (Asetukset). Toimimme näin:</p>
-      <ol>
+    <p class="teksti-pieni">Rock’n Logic vakuuttaa, että radiolaite on radiolaitedirektiivin 2014/53/EU ja RoHS-direktiivin 2011/65/EU mukainen. Vakuutus perustuu laitealustan valmistajan testeihin ja vaatimustenmukaisuusvakuutukseen (yllä).</p>
+    <ul class="asiakirjat">
+      <li><a href="/panel/dokumentit/rnl-panel-eu-vakuutus-valmistaja.pdf" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="eu-vakuutus">Laitealustan valmistajan EU-vaatimustenmukaisuusvakuutus (englanniksi)</a><span>PDF</span></li>
+    </ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Ohjeet</h2>
+    <ul class="asiakirjat">
+      <li><a href="/rnl-panel-asennusohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="asennusohje">Asennusohje (asentajalle)</a><span>PDF</span></li>
+      <li><a href="/rnl-panel-pikaohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="pikaohje">Käyttäjän pikaohje</a><span>PDF</span></li>
+      <li><a href="/rnl-panel-infonaytto-ohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="nayttotila">Näyttötila (aulanäyttö)</a><span>PDF</span></li>
+      <li><a href="/rnl-panel-turvallisuus.pdf?v=27" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="turvallisuus">Turvallisuus ja etähuolto (kiinteistölle ja IT:lle)</a><span>PDF</span></li>
+    </ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Ehdot</h2>
+    <p class="section-intro">Kauppaan sovelletaan näitä ehtoja, kun tarjouksessa tai tilausvahvistuksessa viitataan niihin.</p>
+    <ul class="asiakirjat">
+      <li><a href="/panel/dokumentit/rnl-panel-myynti-ja-toimitusehdot.pdf?v=1.0d" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="myyntiehdot">Myynti- ja toimitusehdot (yritysasiakkaat), versio 1.0, 17.12.2026</a><span>PDF</span></li>
+      <li><a href="/panel/dokumentit/rnl-panel-ohjelmiston-kayttoehdot.pdf?v=1.0d" target="_blank" rel="noopener" data-umami-event="dokumentti" data-umami-event-dok="kayttoehdot">Ohjelmiston käyttöehdot, versio 1.0, 17.12.2026</a><span>PDF</span></li>
+    </ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Turvallisuustiedot</h2>
+    <ul class="feature-list lista"><li><span>Sähköasennukset saa tehdä vain sähköalan ammattilainen.</span></li><li><span>Paneelin virransyöttö on joko PoE++ (<span class="nw">IEEE 802.3bt</span>) tai <span class="nw">24&nbsp;VDC</span>. Älä käytä molempia yhtä aikaa.</span></li><li><span>Paneeli on tarkoitettu kuiviin sisätiloihin. Huolehdi upotetun paneelin tuuletuksesta.</span></li><li><span>Älä avaa laitetta. Viallisen paneelin korjaa tai vaihtaa Rock’n Logic.</span></li><li><span>Paneeli on käyttöliittymä, ei turvallisuus- tai hälytyslaite. Kohteen säätö ja hälytykset toimivat automaatiojärjestelmässä paneelista riippumatta.</span></li></ul>
+  </div>
+</section>
+<section id="tietoturva">
+  <div class="wrap">
+    <h2>Tietoturva</h2>
+    <p class="section-intro">R’nL Panel on suunniteltu automaatioverkkoon, jossa tietoturvan on oltava kunnossa. Siksi paneeli on suljettu laite, joka tekee vain sen, mitä sille on määritetty.</p>
+    <dl class="osaaminen">
+      <div><dt>Kohteen omassa verkossa</dt><dd>Paneeli avaa kohteen järjestelmät suoraan kohteen omassa verkossa. Verkon ulkopuolelle se ottaa yhteyden vain, jos siihen on määritetty pilvivalvomo tai kiinteistö on sallinut etähuollon. Ulkopuolelta paneeliin ei avata yhteyksiä.</dd></div>
+      <div><dt>Etähuolto vain luvalla</dt><dd>Kiinteistö sallii etähuollon paneelin asetuksista kahdeksi tunniksi kerrallaan. Salattu yhteys ulottuu vain paneeliin, ei kiinteistön muuhun verkkoon, ja jokainen avaus kirjataan.</dd></div>
+      <div><dt>Lukittu laite</dt><dd>Paneelilla ei voi avata muita sovelluksia, laitteen asetuksia, USB-tiedostoja tai kehittäjätoimintoja, eikä siihen voi asentaa ohjelmia.</dd></div>
+      <div><dt>Allekirjoitetut päivitykset</dt><dd>Paneeli hyväksyy vain Rock’n Logicin allekirjoittaman sovelluksen. Jos käyttöliittymän päivitys epäonnistuu, edellinen versio palautuu käyttöön automaattisesti.</dd></div>
+      <div><dt>Varmenteiden tarkistus</dt><dd>Internetissä olevan järjestelmän, kuten pilvivalvomon, varmenne tarkistetaan aina. Kohteen omassa verkossa tarkistus otetaan käyttöön kohteen vaatimusten mukaan. Silloin varmenne hyväksytään kerran, eikä paneeli avaa järjestelmää vaihtuneella varmenteella ennen uutta hyväksyntää.</dd></div>
+      <div><dt>Suojatut koodit ja salasanat</dt><dd>Huoltotila aukeaa vain laitekohtaisella koodilla, ja väärät yritykset lukitsevat sen. Salasanat tallennetaan tiivisteinä ja järjestelmien tunnukset salattuina, ja salausavaimet ovat laitteen suojatussa avainvarastossa.</dd></div>
+      <div><dt>Salaamattomat yhteydet näkyvät</dt><dd>Jos kohteen järjestelmä tukee vain salaamatonta http-yhteyttä, paneelin asetuksissa on siitä merkintä ja suositus salatusta yhteydestä.</dd></div>
+      <div><dt>Ei käyttäjätietojen keruuta</dt><dd>Paneeli ei kerää tietoja käyttäjistä eikä lähetä tietoja itsestään.</dd></div>
+      <div><dt>Testaus ennen julkaisua</dt><dd>Jokainen sovellusversio käy ennen julkaisua läpi yli 700 automaattista testiä, joihin kuuluu myös kuormitus- ja hyökkäystestejä.</dd></div>
+      <div><dt>Kyberturvastandardit</dt><dd>Laite täyttää radiolaitteiden kyberturvastandardit <span class="nw">EN 18031-1</span> ja <span class="nw">EN 18031-2</span> laitealustan valmistajan todistuksen mukaan. Sovellus on suunniteltu samojen vaatimusten mukaisesti.</dd></div>
+    </dl>
+    <div class="kaksi kaksi-ylos">
+      <div>
+        <h3 class="valiotsikko">Tukiaika</h3>
+        <p class="teksti-pieni">R’nL Panel -sovellukseen toimitetaan tietoturvapäivityksiä vähintään viiden vuoden ajan paneelin toimituksesta. Päivitykset asennetaan etänä kiinteistön luvalla tai huoltokäynnin yhteydessä.</p>
+        <p class="teksti-pieni">Rock’n Logic vastaa koko paneelin tietoturvasta. Laitealustan käyttöjärjestelmän päivitykset toimitetaan paneeleihin samalla menettelyllä, kun laitealustan toimittaja julkaisee ne.</p>
+      </div>
+      <div>
+        <h3 class="valiotsikko">Tietoturvaongelman ilmoittaminen</h3>
+        <p class="teksti-pieni">Lähetä viesti osoitteeseen <a href="mailto:info@rocknlogic.fi?subject=R%E2%80%99nL%20Panel%3A%20tietoturvailmoitus">info@rocknlogic.fi</a> otsikolla ”tietoturvailmoitus” ja kerro sovelluksen versio, joka näkyy paneelin asetuksissa. Toimimme näin:</p>
+        <ol class="numerot teksti-pieni">
         <li>Vahvistamme vastaanoton kolmen arkipäivän kuluessa.</li>
         <li>Selvitämme, mitä versioita havainto koskee ja kuinka vakava se on.</li>
         <li>Korjaamme ongelman, testaamme korjauksen ja toimitamme sen päivityksenä.</li>
         <li>Tiedotamme asiakkaille ja kumppaneille, mitä tapahtui ja mitä heidän tulee tehdä.</li>
         <li>Aktiivisesti hyödynnetyistä haavoittuvuuksista ilmoitamme viranomaiselle lain edellyttämällä tavalla.</li>
       </ol>
-      <p>Emme ryhdy toimiin ilmoittajaa vastaan, kun havainto ilmoitetaan meille ennen julkistamista.</p>
-
-      <h2>Kierrätys</h2>
-      <p>Paneeli on sähkö- ja elektroniikkalaite. Älä hävitä sitä sekajätteen mukana. Palauta käytöstä poistettu paneeli Rock’n Logicille tai toimita se sähkö- ja elektroniikkaromun keräykseen.</p>
-
-      <h2>Kolmannen osapuolen osat</h2>
-      <p class="huom">R’nL Panel -sovellus © Rock’n Logic Oy. Sovellus sisältää Chakra Petch -fontin, Copyright 2018 The Chakra Petch Project Authors, lisensoitu SIL Open Font License 1.1 -lisenssillä (<a href="https://openfontlicense.org" target="_blank" rel="noopener">openfontlicense.org</a>). Mukana ovat myös Mozillan julkiset juurivarmenteet (Mozilla CA Certificate Program, Mozilla Public License 2.0, mozilla.org/MPL/2.0). Sovelluksessa ei ole muita kolmannen osapuolen ohjelmakirjastoja.</p>
-      <p class="huom">Ohjelmistoluettelo (SBOM, CycloneDX): <a href="rnl-panel-sbom.cdx.json">rnl-panel-sbom.cdx.json</a></p>
-
-      <p style="margin-top:34px"><a class="btn" href="/huolto" data-umami-event="ota-yhteytta" data-umami-event-sijainti="dokumentit">Huolto ja tuki →</a></p>
+        <p class="teksti-pieni">Emme ryhdy toimiin ilmoittajaa vastaan, kun havainto ilmoitetaan meille ennen julkistamista.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Kierrätys ja lisenssit</h2>
+    <div class="kaksi kaksi-ylos">
+      <div>
+        <h3 class="valiotsikko">Kierrätys</h3>
+        <p class="teksti-pieni">Paneeli on sähkö- ja elektroniikkalaite, jota ei saa hävittää sekajätteen mukana. Palauta käytöstä poistettu paneeli Rock’n Logicille tai toimita se sähkö- ja elektroniikkaromun keräykseen.</p>
+      </div>
+      <div>
+        <h3 class="valiotsikko">Kolmannen osapuolen osat</h3>
+        <p class="teksti-pieni">R’nL Panel -sovellus © Rock’n Logic Oy. Sovellus sisältää Chakra Petch -fontin, Copyright 2018 The Chakra Petch Project Authors, lisensoitu SIL Open Font License 1.1 -lisenssillä (<a href="https://openfontlicense.org" target="_blank" rel="noopener">openfontlicense.org</a>). Mukana ovat myös Mozillan julkiset juurivarmenteet (Mozilla CA Certificate Program, Mozilla Public License 2.0, mozilla.org/MPL/2.0). Sovelluksessa ei ole muita kolmannen osapuolen ohjelmakirjastoja.</p>
+        <p class="teksti-pieni">Ohjelmistoluettelo (SBOM, CycloneDX): <a href="rnl-panel-sbom.cdx.json">rnl-panel-sbom.cdx.json</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="inline-cta">
+      <div><h2>Etkö löytänyt etsimääsi?</h2><p class="teksti">Kerro, mitä asiakirjaa tai tietoa tarvitset, niin vastaamme sähköpostitse.</p></div>
+      <a class="btn" href="/huolto" data-umami-event="ota-yhteytta" data-umami-event-sijainti="dokumentit">Huolto ja tuki →</a>
     </div>
   </div>
 </section>

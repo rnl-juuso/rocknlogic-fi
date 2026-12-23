@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R’nL Panel: asennus- ja käyttöönotto-ohje | Rock'n Logic</title>
-<meta name="description" content="R’nL Panel -kosketuspaneelin asennusohje: asennus sapluunalla, virransyöttö (PoE++, 24 VDC, 230 VAC), käyttöönotto, aulanäyttö ja vianetsintä.">
+<meta name="description" content="R’nL Panel -kosketuspaneelin asennusohje: asennus asennussapluunan avulla, virransyöttö (PoE++, 24 VDC, 230 VAC), käyttöönotto, aulanäyttö ja vianetsintä.">
 <link rel="canonical" href="https://rocknlogic.fi/kayttoonotto">
 <meta name="theme-color" content="#0a0c0f">
 <meta property="og:type" content="article">
@@ -17,18 +17,12 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/rnl.css?v=2">
-<link rel="stylesheet" href="/rnl-panel.css?v=4">
+<link rel="stylesheet" href="/rnl-panel.css?v=5">
 <style>
-  .vaihe{margin:0 0 34px;}
-  .vaihe h2{display:flex;align-items:center;gap:12px;font-size:1.15rem;text-transform:uppercase;letter-spacing:.04em;margin:0 0 14px;}
-  .nro{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;background:var(--card);border:1px solid var(--accent-dim);color:var(--accent);font-weight:800;}
-  .huom{border:1px solid #a6402b;color:#e8a08f;padding:10px 14px;margin:6px 0 0;font-weight:700;}
-  .ohjekuva{max-width:560px;width:100%;height:auto;display:block;margin:8px 0 28px;}
-  .lataus{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 34px;}
-  @media print{header,footer,.lataus,.inline-cta{display:none;} body{background:#fff;color:#000;}}
+  @media print{header,footer,.hero-kuva,.inline-cta{display:none;} body{background:#fff;color:#000;}}
 </style>
 </head>
-<body>
+<body class="sivu alasivu">
 <a class="skip-link" href="#main-content">Siirry sisältöön</a>
 <header>
   <div class="wrap">
@@ -44,32 +38,58 @@
   </div>
 </header>
 <main id="main-content">
-<section class="hero">
-  <img class="hero-kuvio hero-kuvio-kevyt" src="/rnl-johtimet.svg" alt="" aria-hidden="true">
-  <div class="wrap">
-    <div class="hero-content">
+<section class="hero tuote-yla">
+  <div class="wrap kaksi">
+    <div>
       <p class="crumbs"><a href="/">Etusivu</a> / <a href="/panel/">R’nL Panel</a> / Asennus- ja käyttöönotto-ohje</p>
-      <p class="eyebrow">R’nL Panel</p>
       <h1>Asennus- ja käyttöönotto-ohje</h1>
-      <p class="lede">Ohje asentajalle: paneelin asennus automaatiokeskuksen oveen tai seinään, kytkennät ja käyttöönotto. Paneelin asetukset avautuvat asetuskoodilla, joka on paneelin takana olevassa tarrassa.</p>
+      <p class="lede">Ohjeessa käydään läpi paneelin asennus keskuksen oveen tai seinään, kytkennät ja käyttöönotto. Paneelin asetukset avautuvat asetuskoodilla, joka on paneelin takana olevassa tarrassa.</p>
+      <div class="napit"><a class="btn" href="/rnl-panel-asennusohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-asennusohje.pdf">Tulosta ohje (PDF)</a></div>
+    </div>
+    <div class="paneeli hero-kuva"><img class="kehys" src="/kuvat/paneeli-kehys.webp" alt="" width="1800" height="1156"><div class="ruutu"><img src="/kuvat/ruutu-aloitus.webp?v=2" alt="R’nL Panelin aloitussivu, jolta automaatiojärjestelmä avataan" width="1440" height="810"></div></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Asennus ja käyttöönotto</h2>
+    <div class="grid grid-2">
+      <div class="card"><h3><span class="nro">1</span>Ennen asennusta</h3><ul class="feature-list lista"><li><span>Toimitus sisältää paneelin, upotuskiinnikkeet, verkkolaitteen ja asennussapluunan.</span></li><li><span>Paneelin syvyys kehyksen takana on 47 mm. Varaa lisäksi tilaa kaapeleille.</span></li><li><span>Virransyöttöön käy PoE++, 24 VDC tai 230 VAC. Tavallinen PoE- tai PoE+-syöttö ei riitä.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">2</span>Asennus</h3><ul class="feature-list lista"><li><span>Kiinnitä 1:1-asennussapluuna paikalleen ja tee aukko (404 x 253 mm) sahauslinjan mukaan.</span></li><li><span>Jos tulostat asennussapluunan itse, tulosta se 100 %:n koossa ja tarkista mitat sen mittajanasta.</span></li><li><span>Kiinnitä paneeli sen omilla kiinnikkeillä. Älä kiristä liikaa.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">3</span>Kytkennät ja käynnistys</h3><ul class="feature-list lista"><li><span>PoE++-syöttö: kytke verkkokaapeli paneelin PoE-porttiin. Kaapeli tuo virran ja verkon.</span></li><li><span>24 VDC -syöttö: kytke 24 VDC paneelin 2-napaiseen Phoenix-ruuviliittimeen. Tarkista napaisuus (+ ja -).</span></li><li><span>230 VAC -syöttö: kytke verkkolaite paneelin virtaliittimeen. Käytä vain yhtä syöttötapaa kerrallaan.</span></li><li><span>Paneeli käynnistyy suoraan R’nL Panelin aloitussivulle.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">4</span>Käyttöönotto</h3><ul class="feature-list lista"><li><span>Lisää kohteen nimi ja järjestelmät paneelin asetuksiin (asetuskoodi on paneelin takana olevassa tarrassa). Samanlaiset järjestelmät lisäät nopeimmin Kopioi-painikkeella.</span></li><li><span>Pilvivalvomo: jos kirjautumispainike ei toimi, paina sitä kolmesti ja hyväksy osoite asetuskoodilla.</span></li><li><span>Tarkista lopuksi, että nimi on oikein, jokaisen järjestelmän kohdalla lukee Vastaa ja järjestelmät avautuvat eikä asetuksiin pääse ilman koodia.</span></li><li><span>Etähuolto R’nL:n pyynnöstä: valitse Asetukset &gt; Etähuolto &gt; Salli etähuolto 2 tunniksi. Jos kaapeliverkossa ei ole internetiä, liitä paneeli myös Wi-Fi-verkkoon, jossa on. Sitä käytetään vain luvan ajan.</span></li><li><span>Laitteen ID ja Huolto ja tuki -QR-koodi (vikailmoitus ja tuki) näkyvät näytön alareunassa.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">5</span>Vianetsintä</h3><ul class="feature-list lista"><li><span>Paneeli ei käynnisty: tarkista virransyöttö. PoE-syötön on oltava PoE++ ja kaapelin PoE-portissa.</span></li><li><span>Yhteys odottaa hyväksyntää, kohteen oma järjestelmä: laitteessa on itse tehty varmenne. Anna asetuskoodi, vertaa sormenjälkeä laitteen varmennetietoihin ja hyväksy, kun ne täsmäävät.</span></li><li><span>Yhteys odottaa hyväksyntää, pilvivalvomo: palvelun varmenne ei ole kunnossa. Tarkista, että osoite on oikein, ja pyydä toimittajaa korjaamaan varmenne. Sitä ei hyväksytä paneelissa.</span></li><li><span>Järjestelmä ei avaudu tai lukee Ei vastaa: tarkista verkkokaapeli, portti ja osoite. Tee tarvittaessa vikailmoitus: rocknlogic.fi/huolto.</span></li></ul></div>
+      <div class="card"><h3>Käyttäjälle</h3><ul class="feature-list lista"><li><span><strong>Avaa järjestelmä:</strong> Valitse aloitussivulta järjestelmä ja paina Avaa.</span></li><li><span><strong>Palaa alkuun:</strong> Paina näytön yläpalkin kotipainiketta.</span></li><li><span><strong>Näyttö on pimeä:</strong> Kosketa näyttöä. Paneeli siirtyy lepotilaan, kun sitä ei ole käytetty 30 minuuttiin.</span></li><li><span><strong>Asetukset ja etähuolto:</strong> Asetukset on suojattu, ja niitä muuttaa vain huolto. Etähuolto avataan vain kiinteistön luvalla, enintään 2 tunniksi kerrallaan.</span></li></ul></div>
+    </div>
+  </div>
+</section>
+<section id="aulanaytto">
+  <div class="wrap">
+    <h2>Aula- ja infonäyttö (näyttötila)</h2>
+    <p class="section-intro">Sama paneeli toimii myös aulan tai valvomon näyttönä. Näyttötila otetaan käyttöön paneelin asetuksissa kohdassa Näyttötila (aulanäyttö).</p>
+    <div class="grid grid-2">
+      <div class="card"><h3><span class="nro">1</span>Mihin näyttötila sopii</h3><ul class="feature-list lista"><li><span>Näyttötilassa paneeli esittää valittua sivua jatkuvasti, esimerkiksi energialukemia tai kiinteistön tilannekuvaa. Jos sivuja on useita, ne vaihtuvat vuorotellen.</span></li><li><span>Luo järjestelmään näyttöä varten oma käyttäjä, jolla on vain lukuoikeus näytettäviin sivuihin.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">2</span>Asetus</h3><ul class="feature-list lista"><li><span>Avaa Asetukset asetuskoodilla, joka on paneelin takana olevassa tarrassa, ja valitse Näyttötila (aulanäyttö) &gt; Käytössä. Lisää näkymä -ikkuna aukeaa.</span></li><li><span>Paina Valitse järjestelmästä, siirry näytettävälle sivulle ja paina Lisää ja jatka. Viimeisen sivun kohdalla paina Lisää ja lopeta. Sivut tulevat listaan pikkukuvineen, ja sivun osoitteen voi myös liittää itse.</span></li><li><span>Kirjautuminen: anna näyttökäyttäjän tunnus kohdassa 2. Toimialue täytetään vain, jos sivulla on Domain-kenttä. Jos jokin sivu vaatii eri käyttäjän, valitse näkymälle Oma tunnus.</span></li><li><span>Valitse, milloin näyttö on päällä: Aina, Arkisin, Joka päivä tai Mukautettu. Muina aikoina näyttö on musta.</span></li><li><span>Paina lopuksi Tallenna ja avaa näkymä. Paneeli avaa näkymän 5 sekunnin laskurin jälkeen.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">3</span>Näin näyttötila toimii</h3><ul class="feature-list lista"><li><span>Paneeli kirjautuu itse, myös silloin kun istunto vanhenee. Väärällä salasanalla se yrittää enintään 3 kertaa 15 minuutissa, jottei tili lukitu.</span></li><li><span>Näkymä on vain katseltava: kosketus, vieritys ja zoomaus on estetty. Yläreunan R’nL-palkissa näkyvät kohteen nimi ja kello.</span></li><li><span>Kun Lisäasetuksissa on valittu Salli kosketus näkymässä, näkymää voi myös käyttää. Paneeli palaa kiertoon 5 minuutin kuluttua viimeisestä kosketuksesta.</span></li><li><span>Jos sivu ei aukea, näytöllä lukee Näkymään ei saatu yhteyttä, ja paneeli yrittää uudelleen 30 sekunnin välein.</span></li></ul></div>
+      <div class="card"><h3><span class="nro">4</span>Valvonta ja varmenne (Lisäasetukset)</h3><ul class="feature-list lista"><li><span>Teksti, jonka pitää näkyä näkymässä: anna esimerkiksi kWh, °C tai kohteen nimi. Jos tekstiä ei löydy, paneeli lataa sivun uudelleen (enintään 3 kertaa 10 minuutissa).</span></li><li><span>Jos näkymiä on useita, teksti tarkistetaan jokaisesta, joten valitse kaikille yhteinen teksti. Jos näkymässä on vain kuva tai kaavio, jätä kenttä tyhjäksi. Virhesivut tunnistetaan silti.</span></li><li><span>Hyväksy laitteen oma varmenne: valitse tämä, kun kohteen verkossa oleva laite käyttää itse allekirjoitettua varmennetta. Avaa pilvivalvomo ensin kerran aloitussivulta, sillä näyttötila ei kysy hyväksyntöjä.</span></li></ul></div>
+      <div class="card card-leva"><h3><span class="nro">5</span>Asetukset näkymän päältä ja vianetsintä</h3><ul class="feature-list lista"><li><span>Pidä R’nL-palkin vasemman reunan hammasratasta painettuna 2 sekuntia ja anna asetuskoodi. Valittavana ovat Paneelin asetukset, Tauota 15 tai 60 min (kosketus toimii tauon ajan), Jatka nyt ja Lataa näkymä.</span></li><li><span>Kirjautuminen ei onnistu: tarkista tunnus ja salasana järjestelmän omalla sivulla. Jos kirjautumissivu on poikkeava, sen kentät voi määrittää Lisäasetuksissa.</span></li><li><span>Järjestelmä ei vastaa tai näkymä ei näytä oikealta: tarkista osoite, paneelin verkko ja valvontateksti. Tee tarvittaessa vikailmoitus: rocknlogic.fi/huolto.</span></li></ul></div>
     </div>
   </div>
 </section>
 <section>
   <div class="wrap">
-    <div class="prose">
-      <img class="ohjekuva" src="/rnl-panel.png?v=32" alt="R’nL Panel -kosketuspaneeli, näytöllä alakeskuksen automaatio" width="1000" height="675" loading="lazy">
-      <div class="vaihe"><h2><span class="nro">1</span>Ennen asennusta</h2><ul class="feature-list"><li>Toimituksessa ovat paneeli, uppoasennuskiinnikkeet, virtalähde ja asennussapluuna.</li><li>Paneelin syvyys kehyksen takana on 47 mm. Varaa lisäksi tilaa kaapeleille.</li><li>Virransyöttö: PoE++, 24 VDC tai 230 VAC. Tavallinen PoE- tai PoE+-syöttö ei riitä.</li></ul></div><div class="vaihe"><h2><span class="nro">2</span>Asennus</h2><ul class="feature-list"><li>Kiinnitä 1:1-asennussapluuna paikalleen ja tee aukko (404 x 253 mm) sahauslinjan mukaan.</li><li>Jos tulostat sapluunan itse, tulosta se 100 %:n koossa ja tarkista mitta sapluunan mittajanasta.</li><li>Kiinnitä paneeli sen omilla kiinnikkeillä. Älä kiristä liikaa.</li></ul></div><div class="vaihe"><h2><span class="nro">3</span>Kytkennät ja käynnistys</h2><ul class="feature-list"><li>PoE++-syöttö: kytke verkkokaapeli paneelin PoE-porttiin. Kaapeli tuo virran ja verkon.</li><li>24 VDC -syöttö: kytke 24 VDC paneelin 2-napaiseen Phoenix-ruuviliittimeen. Tarkista napaisuus (+ ja -).</li><li>230 VAC -syöttö: kytke verkkolaite paneelin virtaliittimeen. Käytä vain yhtä syöttötapaa kerrallaan.</li><li>Paneeli käynnistyy suoraan R’nL Panelin aloitussivulle.</li></ul></div><div class="vaihe"><h2><span class="nro">4</span>Käyttöönotto</h2><ul class="feature-list"><li>Lisää kohteen nimi ja järjestelmät paneelin asetuksiin (asetuskoodi on paneelin takana olevassa tarrassa). Samanlaiset nopeasti Kopioi-painikkeella.</li><li>Pilvivalvomo: jos kirjautumispainike ei toimi, paina sitä kolmesti ja hyväksy osoite asetuskoodilla.</li><li>Tarkista lopuksi: nimi on oikein, jokaisella järjestelmällä lukee Vastaa ja jokainen avautuu, asetuksiin ei pääse ilman koodia.</li><li>Etähuolto R’nL:n pyynnöstä: Asetukset &gt; Etähuolto &gt; Salli 2 tunniksi. Jos kaapeliverkossa ei ole internetiä, liitä paneeli myös Wi-Fiin, jossa on internet (käytetään vain luvan ajan).</li><li>Laitteen ID ja Huolto ja tuki -QR-koodi (vikailmoitus ja tuki) näkyvät näytön alareunassa.</li></ul></div><div class="vaihe"><h2><span class="nro">5</span>Vianetsintä</h2><ul class="feature-list"><li>Paneeli ei käynnisty: tarkista virransyöttö (PoE: syötön oltava PoE++ ja kaapeli PoE-portissa).</li><li>Yhteys odottaa hyväksyntää, kohteen oma järjestelmä: laitteessa on itse tehty varmenne. Anna asetuskoodi, vertaa sormenjälkeä laitteen varmennetietoihin ja hyväksy, kun ne täsmäävät.</li><li>Yhteys odottaa hyväksyntää, pilvivalvomo: palvelun varmenne ei ole kunnossa. Tarkista, että osoite on oikein, ja pyydä toimittajaa korjaamaan varmenne. Sitä ei hyväksytä paneelissa.</li><li>Järjestelmä ei avaudu tai lukee Ei vastaa: tarkista verkkokaapeli, portti ja osoite. Tee tarvittaessa vikailmoitus: rocknlogic.fi/huolto.</li></ul></div>
-      <div class="vaihe"><h2><span class="nro">i</span>Käyttäjälle</h2><ul class="feature-list"><li><strong>Avaa järjestelmä:</strong> Valitse aloitussivulta järjestelmä ja paina Avaa.</li><li><strong>Palaa alkuun:</strong> Paina näytön yläpalkin kotipainiketta.</li><li><strong>Näyttö on pimeä:</strong> Koske näyttöä. Näytönsäästäjä käynnistyy 30 minuutin käyttämättömyyden jälkeen.</li><li><strong>Asetukset ja etähuolto:</strong> Asetukset on suojattu, ja niitä muuttaa vain huolto. Etähuolto avataan vain kiinteistön luvalla, enintään 2 tunniksi kerrallaan.</li></ul></div>
-      <div class="vaihe"><h2><span class="nro">A</span>Aulanäyttö (näyttötila)</h2><p>Sama paneeli toimii aulan tai valvomon näyttönä. Asetukset tehdään paneelin asetuksissa kohdassa Näyttötila (aulanäyttö).</p></div>
-      <div class="vaihe"><h3>Mihin näyttötila sopii</h3><ul class="feature-list"><li>Paneeli näyttää valittua sivua jatkuvasti, esim. aulan energialukemat tai kiinteistön tilannekuvan. Useampi näkymä voi vaihtua vuorotellen.</li><li>Tee järjestelmään näyttöä varten oma käyttäjä, jolla on vain lukuoikeus näytettäviin sivuihin.</li></ul></div><div class="vaihe"><h3>Asetus</h3><ul class="feature-list"><li>Avaa Asetukset asetuskoodilla (tarra paneelin takana) ja valitse Näyttötila (aulanäyttö) &gt; Käytössä. Lisää näkymä -ikkuna aukeaa.</li><li>Valitse järjestelmästä, siirry näytettävälle sivulle ja paina Lisää ja jatka, viimeisellä Lisää ja lopeta. Sivut tulevat listaan pikkukuvineen; osoitteen voi myös liittää. Useampi vaihtuu vuorotellen.</li><li>Kirjautuminen: näyttökäyttäjän tunnus kohtaan 2 (Toimialue vain, jos sivulla on Domain-kenttä). Eri käyttäjän sivulle näkymän Oma tunnus.</li><li>Milloin näyttö on päällä: Aina, Arkisin, Joka päivä tai Mukautettu. Muuna aikana näyttö on musta.</li><li>Tallenna ja avaa näkymä. Paneeli näyttää 5 sekunnin laskurin ja avaa näkymän.</li></ul></div><div class="vaihe"><h3>Näin näyttötila toimii</h3><ul class="feature-list"><li>Paneeli kirjautuu itse ja kirjautuu uudelleen, jos istunto vanhenee. Väärällä salasanalla se yrittää enintään 3 kertaa 15 minuutissa, jottei tili lukitu.</li><li>Näkymä on vain katseltava: kosketus, vieritys ja zoomaus on estetty. Yläreunassa on R’nL-palkki: kohteen nimi ja kello.</li><li>Salli kosketus näkymässä (Lisäasetukset): näkymää voi käyttää, ja paneeli palaa kiertoon 5 minuutin kuluttua viimeisestä kosketuksesta.</li><li>Jos sivu ei aukea, näytöllä lukee Näkymään ei saatu yhteyttä, ja paneeli yrittää uudelleen 30 sekunnin välein.</li></ul></div><div class="vaihe"><h3>Valvonta ja varmenne (Lisäasetukset)</h3><ul class="feature-list"><li>Teksti, jonka pitää näkyä näkymässä: esim. kWh, °C tai kohteen nimi. Jos tekstiä ei löydy, paneeli lataa sivun uudelleen (enintään 3 kertaa 10 minuutissa).</li><li>Useampi näkymä: teksti tarkistetaan jokaisesta, joten valitse kaikille yhteinen teksti. Pelkkä kuva tai kaavio: jätä tyhjäksi (virhesivut tunnistetaan silti).</li><li>Hyväksy laitteen oma varmenne: rastita, kun kohteen verkon laite käyttää omaa (itse allekirjoitettua) varmennetta. Pilvivalvomo: avaa se ensin kerran aloitussivulta, näyttötila ei kysy hyväksyntöjä.</li></ul></div><div class="vaihe"><h3>Asetukset näkymän päältä ja vianetsintä</h3><ul class="feature-list"><li>Pidä R’nL-palkin vasemman reunan hammasratasta painettuna 2 sekuntia ja anna asetuskoodi: Paneelin asetukset, Tauota 15 tai 60 min (kosketus toimii tauon ajan), Jatka nyt, Lataa näkymä.</li><li>Kirjautuminen ei onnistu: tarkista tunnus ja salasana järjestelmän omalla sivulla. Erikoisessa kirjautumissivussa kentät voi antaa Lisäasetuksissa.</li><li>Järjestelmä ei vastaa tai näkymä ei näytä oikealta: tarkista osoite, paneelin verkko ja valvontateksti. Tarvittaessa vikailmoitus: rocknlogic.fi/huolto.</li></ul></div>
-      <div class="vaihe"><h2><span class="nro">↓</span>Tulostettavat ohjeet (PDF)</h2><ul class="feature-list"><li><a href="/rnl-panel-asennusohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-asennusohje.pdf?v=27">Asennusohje (asentajalle)</a></li><li><a href="/rnl-panel-infonaytto-ohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-infonaytto-ohje.pdf?v=27">Näyttötila (aulanäyttö)</a></li><li><a href="/rnl-panel-pikaohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-pikaohje.pdf?v=27">Käyttäjän pikaohje</a></li><li><a href="/rnl-panel-turvallisuus.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-turvallisuus.pdf?v=27">Turvallisuus ja etähuolto</a></li></ul></div>
-    </div>
+    <h2>Tulostettavat ohjeet</h2>
+    <ul class="asiakirjat">
+      <li><a href="/rnl-panel-asennusohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-asennusohje.pdf">Asennusohje (asentajalle)</a><span>PDF</span></li>
+      <li><a href="/rnl-panel-infonaytto-ohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-infonaytto-ohje.pdf">Näyttötila (aulanäyttö)</a><span>PDF</span></li>
+      <li><a href="/rnl-panel-pikaohje.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-pikaohje.pdf">Käyttäjän pikaohje</a><span>PDF</span></li>
+      <li><a href="/rnl-panel-turvallisuus.pdf?v=27" target="_blank" rel="noopener" data-umami-event="ohje-pdf" data-umami-event-ohje="rnl-panel-turvallisuus.pdf">Turvallisuus ja etähuolto</a><span>PDF</span></li>
+    </ul>
+  </div>
+</section>
+<section>
+  <div class="wrap">
     <div class="inline-cta">
-      <div>
-        <h3>Tarvitsetko apua asennuksessa?</h3>
-        <p>Lähetä viesti huoltosivulla tai sähköpostia info@rocknlogic.fi</p>
-      </div>
+      <div><h2>Tarvitsetko apua asennuksessa?</h2><p class="teksti">Lähetä viesti huoltosivulla tai sähköpostitse osoitteeseen info@rocknlogic.fi.</p></div>
       <a class="btn" href="/huolto" data-umami-event="ota-yhteytta" data-umami-event-sijainti="kayttoonotto">Huolto ja tuki →</a>
     </div>
   </div>
